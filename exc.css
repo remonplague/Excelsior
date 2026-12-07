@@ -4313,6 +4313,9 @@ html.wg-light .ex-lcd-n{background:#e9f0ff; color:#2348c9; text-shadow:none; box
 .ex-comm .wg-recent-item, html.wg-light .ex-comm .wg-recent-item{background:var(--ex-glass2)!important; background-image:none!important; border:1px solid var(--ex-edge)!important; border-left:3px solid var(--ex-a)!important; border-radius:14px!important; box-shadow:none!important; margin:0 0 8px!important}
 .ex-comm .wg-recent-item:hover{border-left-color:var(--ex-b)!important}
 .ex-comm .wg-recent-list{padding:12px 14px 14px!important; background:none!important}
+/* il Comunicatore riempie la colonna */
+.ex-desk>.ex-mid{display:flex; flex-direction:column; align-self:stretch}
+.ex-desk>.ex-mid>.ex-comm{flex:1 1 auto}
 
 
 /* =====================================================================
@@ -4505,7 +4508,7 @@ html.wg-light #topic td.al-has-pc{background:radial-gradient(120% 60% at 50% 0, 
 #topic li.post:not(.al3-is-sheet) td.right table.color td, #topic li.post:not(.al3-is-sheet) td.right .color{font:400 15.5px/1.75 var(--f-text)!important; color:var(--text)!important; background:none!important}
 .al3-game td.right table.color td, .al3-game .av-narr{font:400 17px/1.8 var(--f-quote)!important; color:var(--text)!important; letter-spacing:0!important}
 .al3-game .av-narr::first-letter, html.ex-game-topic li.post .av-narr::first-letter, li.post .av-narr::first-letter{font:600 54px/.8 var(--f-quote)!important; color:var(--ex-a)!important; float:left; margin:7px 10px 0 0!important; background:none!important; padding:0!important}
-html.ex-game-topic li.post:not(.al3-is-sheet) .av-narr, html.ex-game-topic li.post:not(.al3-is-sheet) .av-narr td{font:400 17px/1.8 var(--f-quote)!important; letter-spacing:0!important}
+html.ex-game-topic #topic li.post:not(.al3-is-sheet) td.right table.color td, html.ex-game-topic #topic li.post:not(.al3-is-sheet) td.right .color{font:400 16.5px/1.8 var(--f-quote)!important; letter-spacing:0!important}
 .av-say{color:var(--ex-a)!important; font-weight:500!important}
 html.wg-light .av-say{color:#c2341f!important}
 #topic li.post:not(.al3-is-sheet) td.right .color a{color:var(--ex-a)!important}
@@ -4639,3 +4642,7 @@ html .al3-pf-char small, html .al3-pf-char em{font:600 11px/1.2 var(--f-text)!im
 html .al3-pf-fact{border-radius:16px!important; border:1px solid var(--ex-edge)!important; border-left:1px solid var(--ex-edge)!important; background:var(--ex-glass)!important; box-shadow:none!important}
 html .al3-pf-fact>.al3-i{border-radius:50%!important; border:0!important; background:rgba(var(--ex-a-rgb),.14)!important; color:var(--ex-a)!important}
 html .al3-pf-fact span{font:600 10.5px/1.2 var(--f-text)!important; letter-spacing:.06em!important; color:var(--muted)!important}
+
+/* ---------- sezioni: quattro sottosezioni stanno su una riga sola ---------- */
+body#forum .container>.board .big_list:has(>li.wg-card:nth-child(4):last-child){grid-template-columns:repeat(4, minmax(0,1fr))!important}
+@media (max-width:900px){ body#forum .container>.board .big_list:has(>li.wg-card:nth-child(4):last-child){grid-template-columns:repeat(2, minmax(0,1fr))!important} }
