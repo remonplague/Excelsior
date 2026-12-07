@@ -78,7 +78,7 @@ var WG_CONFIG = {
   title: "Excelsior",
   absenceTopic: "",
   minChars: 0,
-  tagline: "L’alba dell’Era degli Eroi · GDR play by forum",
+  tagline: "Terra-616 · L’alba dell’Era degli Eroi",
   banner: "",
   banners: [],
   nav: [
@@ -127,11 +127,11 @@ var WG_CONFIG = {
   avatars: true,
   kingdoms: {},
   groups: {
-    Amministratore: { acc: "#FF5A4E", motto: "Staff", icon: "crown" },
-    Moderatore: { acc: "#4D7CFF", motto: "Staff", icon: "help" },
-    Staff: { acc: "#FF5A4E", motto: "Staff", icon: "crown" },
-    Players: { acc: "#4D7CFF", motto: "In scena", icon: "users" },
-    Readers: { acc: "#A7B0C8", motto: "Lettori", icon: "eye" },
+    Amministratore: { acc: "#C8202F", motto: "Staff", icon: "crown" },
+    Moderatore: { acc: "#C8202F", motto: "Staff", icon: "help" },
+    Staff: { acc: "#C8202F", motto: "Staff", icon: "crown" },
+    Players: { acc: "#A3A3A8", motto: "In scena", icon: "users" },
+    Readers: { acc: "#6F6F74", motto: "Lettori", icon: "eye" },
   },
   registryTopic: "",
   doneSection: "65123331",
@@ -152,66 +152,66 @@ var WG_CONFIG = {
     ["Ambientazione", "L&rsquo;universo Marvel all&rsquo;alba dell&rsquo;Era degli Eroi, con i personaggi canon scelti dai giocatori"],
     ["Sistema di gioco", "Marvel Multiverse Role-Playing Game"],
     ["Fotografie", "Unsplash"],
-    ["Caratteri", "Unbounded, Outfit, Fraunces e VT323 (Google Fonts)"],
+    ["Caratteri", "Bodoni Moda, Oswald, Jost, Cormorant Garamond e Space Mono (Google Fonts)"],
     ["Piattaforma", "ForumFree"],
   ],
   /* gruppi di sezioni: sottotitolo e iniziale */
   catInfo: {
-    benvenuto: ["Primi passi nell’Era degli Eroi", "B"],
-    schedario: ["Schede, volti e legami", "S"],
-    "new york": ["La città dove tutto comincia", "N"],
-    "stati uniti": ["Da costa a costa", "U"],
-    "il mondo": ["Regni, isole e montagne lontane", "M"],
-    "fuori dal pianeta": ["Stelle, imperi e regni oltre il cielo", "✦"],
-    "passato e futuro": ["Ieri, domani e tutto quello che sta in mezzo", "T"],
-    "realta alternative": ["Dimensioni, varianti e mondi del «e se…?»", "∞"],
-    "fuori dal gioco": ["Chiacchiere e archivio", "F"],
+    benvenuto: ["Primi passi nell’Era degli Eroi", "01"],
+    schedario: ["Schede, volti e legami", "02"],
+    "new york": ["La città dove tutto comincia", "03"],
+    "stati uniti": ["Da costa a costa", "04"],
+    "il mondo": ["Regni, isole e montagne lontane", "05"],
+    "fuori dal pianeta": ["Stelle, imperi e regni oltre il cielo", "06"],
+    "passato e futuro": ["Ieri, domani e tutto quello che sta in mezzo", "07"],
+    "realta alternative": ["Dimensioni, varianti e mondi del «e se…?»", "08"],
+    "fuori dal gioco": ["Chiacchiere e archivio", "09"],
   },
-  /* sezioni: colore, foto (Unsplash) e una battuta */
+  /* sezioni: foto (Unsplash) e una battuta */
   sections: {
-    f65116486: { acc: "#FFC24B", img: olfPhoto("1778735501172-1cb818f4c759"), quote: "Annunci, eventi e assenze. Lo staff legge tutto, anche i post-it." },
-    f65116487: { acc: "#FFC24B", img: olfPhoto("1494587416117-f102a2ac0a8d"), quote: "Ogni eroe ha un’identità segreta. Qui puoi rivelare la tua." },
-    f65116488: { acc: "#FFC24B", img: olfPhoto("1638262052640-82e94d64664a"), quote: "Squadre, alleanze, team-up: insieme si salva il mondo." },
-    f65123292: { acc: "#FFC24B", img: olfPhoto("1569235186275-626cb53b83ce"), quote: "Ogni leggenda comincia da un fascicolo." },
-    f65123293: { acc: "#FFC24B", img: olfPhoto("1768158989131-64cbff67f292"), quote: "Approvate: il mondo sa che esistono." },
-    f65123294: { acc: "#FFC24B", img: olfPhoto("1750935578389-6e1445f5fd8d"), quote: "In attesa del via libera dello staff." },
-    f65123295: { acc: "#FFC24B", img: olfPhoto("1590065635566-dc6959d6f8ee"), quote: "Un volto per ogni maschera." },
-    f65123296: { acc: "#FFC24B", img: olfPhoto("1547042591-aae98619aab5"), quote: "Alleati, nemesi e amori impossibili." },
-    f65123297: { acc: "#FF5A4E", img: olfPhoto("1519687198309-ea5b4e52fc1c"), quote: "Torri, laboratori e un cielo pieno di gente che vola." },
-    f65123298: { acc: "#FF5A4E", img: olfPhoto("1574790989029-373ba6b885bb"), quote: "Qui la giustizia si fa sui tetti, e di notte." },
-    f65123299: { acc: "#FF5A4E", img: olfPhoto("1625235521692-e2d9bfba6234"), quote: "Caffè, artisti e una porta che non tutti vedono." },
-    f65123300: { acc: "#FF5A4E", img: olfPhoto("1728175479221-54ae3f0e8683"), quote: "Musica, memoria e un quartiere che si difende da sé." },
-    f65123301: { acc: "#FF5A4E", img: olfPhoto("1609194243294-41e8564646c2"), quote: "Case basse, sogni alti e poteri nuovi di zecca." },
-    f65123302: { acc: "#FF5A4E", img: olfPhoto("1477882244523-716124bf91a1"), quote: "Dall’altra parte del ponte, la gente si arrangia." },
-    f65123303: { acc: "#4D7CFF", img: olfPhoto("1698543753012-d6d921cb64cd"), quote: "Una scuola per giovani dotati, e un sogno ancora da difendere." },
-    f65123304: { acc: "#4D7CFF", img: olfPhoto("1569328922596-4c04460c91a2"), quote: "Dove si decide chi è un eroe e chi un pericolo." },
-    f65123305: { acc: "#4D7CFF", img: olfPhoto("1771273142770-9af224cf2050"), quote: "Staccionate bianche e risate registrate. Troppo perfetto." },
-    f65123306: { acc: "#4D7CFF", img: olfPhoto("1719858403364-83f7442a197e"), quote: "Sole, nebbia e studi che costruiscono armature." },
-    f65123307: { acc: "#4D7CFF", img: olfPhoto("1509316785289-025f5b846b35"), quote: "Sabbia, basi segrete e cose cadute dal cielo." },
-    f65123308: { acc: "#FFB547", img: olfPhoto("1523952578875-e6bb18b26645"), quote: "Dietro la cascata, il futuro è già arrivato." },
-    f65123309: { acc: "#FFB547", img: olfPhoto("1514539079130-25950c84af65"), quote: "Un regno di montagne dove ogni cosa ha un padrone." },
-    f65123310: { acc: "#FFB547", img: olfPhoto("1745659634688-2f5d606653e4"), quote: "Un piccolo paese con grandi cicatrici." },
-    f65123311: { acc: "#FFB547", img: olfPhoto("1502085671122-2d218cd434e6"), quote: "Un’isola per i mutanti: rifugio o gabbia." },
-    f65123312: { acc: "#FFB547", img: olfPhoto("1502099530544-2b61cbaed85c"), quote: "Porto basso, città alta. Tutto ha un prezzo." },
-    f65123313: { acc: "#FFB547", img: olfPhoto("1746037299553-2134e1aa2e43"), quote: "Si arriva per guarire, si resta per imparare." },
-    f65123314: { acc: "#8F7DFF", img: olfPhoto("1589392997806-0066ab70c2d9"), quote: "Il ponte arcobaleno porta dove gli dei hanno un indirizzo." },
-    f65123315: { acc: "#8F7DFF", img: olfPhoto("1639525558181-79bfd2f10cb5"), quote: "Un impero blu e una guerra che non finisce mai." },
-    f65123316: { acc: "#8F7DFF", img: olfPhoto("1655509206649-a63396bed840"), quote: "Una città dentro la testa di un gigante." },
-    f65123317: { acc: "#8F7DFF", img: olfPhoto("1447433589675-4aaa569f3e05"), quote: "Sulla faccia nascosta, qualcuno osserva." },
-    f65123318: { acc: "#8F7DFF", img: olfPhoto("1608178398319-48f814d0750c"), quote: "Stelle, navi e chi è caduto dal cielo." },
-    f65123319: { acc: "#2FD3C1", img: olfPhoto("1574091101798-a51d50ed3d0c"), quote: "1941: il mondo ha bisogno di una sentinella." },
-    f65123320: { acc: "#2FD3C1", img: olfPhoto("1772132823993-e0cb98edf929"), quote: "Spie, muri e segreti sepolti negli anni Sessanta." },
-    f65123321: { acc: "#2FD3C1", img: olfPhoto("1786475319007-b7df335650fb"), quote: "Nueva York, neon e corporazioni." },
-    f65123322: { acc: "#2FD3C1", img: olfPhoto("1704893287279-7292d4285ff8"), quote: "Futuri che qualcuno cerca ancora di cambiare." },
-    f65123323: { acc: "#2FD3C1", img: olfPhoto("1533749047139-189de3cf06d3"), quote: "Dove il tempo si ferma, e qualcuno prende appunti." },
-    f65123324: { acc: "#E45CFF", img: olfPhoto("1556388275-bb5585725aca"), quote: "Oltre la magia c’è solo fame." },
-    f65123325: { acc: "#E45CFF", img: olfPhoto("1706800696671-570820e7ff39"), quote: "Un universo al contrario, oltre un portale." },
-    f65123326: { acc: "#E45CFF", img: olfPhoto("1714625053271-44c7dad11629"), quote: "Il riflesso del mondo, dove nessuno ti sente." },
-    f65123327: { acc: "#E45CFF", img: olfPhoto("1634016872658-c6f0186d950f"), quote: "Un mondo cucito con i pezzi di altri mondi." },
-    f65123328: { acc: "#E45CFF", img: olfPhoto("1545431613-51ec097943c6"), quote: "E se…? Ogni scelta apre una Terra nuova." },
-    f65123329: { acc: "#A7B0C8", img: olfPhoto("1555992336-fb0d29498b13"), quote: "Fuori gioco: film, fumetti e teorie impossibili." },
-    f65123330: { acc: "#A7B0C8", img: olfPhoto("1511882150382-421056c89033"), quote: "Giochi, sondaggi e contest della community." },
-    f65123331: { acc: "#A7B0C8", img: olfPhoto("1574267432553-4b4628081c31"), quote: "Storie finite, custodite per sempre." },
+    f65116486: { img: olfPhoto("1782061817592-55b72f4a182e"), quote: "Annunci, eventi e assenze. Lo staff legge tutto, anche i post-it." },
+    f65116487: { img: olfPhoto("1602866846830-cdd275073c0c"), quote: "Ogni eroe ha un’identità segreta. Qui puoi rivelare la tua." },
+    f65116488: { img: olfPhoto("1659463964171-850d7f507602"), quote: "Squadre, alleanze, team-up: insieme si salva il mondo." },
+    f65123292: { img: olfPhoto("1569235186275-626cb53b83ce"), quote: "Ogni leggenda comincia da un fascicolo." },
+    f65123293: { img: olfPhoto("1768158989131-64cbff67f292"), quote: "Approvate: il mondo sa che esistono." },
+    f65123294: { img: olfPhoto("1750935578389-6e1445f5fd8d"), quote: "In attesa del via libera dello staff." },
+    f65123295: { img: olfPhoto("1590065635566-dc6959d6f8ee"), quote: "Un volto per ogni maschera." },
+    f65123296: { img: olfPhoto("1547042591-aae98619aab5"), quote: "Alleati, nemesi e amori impossibili." },
+    f65123297: { img: olfPhoto("1519687198309-ea5b4e52fc1c"), quote: "Torri, laboratori e un cielo pieno di gente che vola." },
+    f65123298: { img: olfPhoto("1574790989029-373ba6b885bb"), quote: "Qui la giustizia si fa sui tetti, e di notte." },
+    f65123299: { img: olfPhoto("1625235521692-e2d9bfba6234"), quote: "Caffè, artisti e una porta che non tutti vedono." },
+    f65123300: { img: olfPhoto("1728175479221-54ae3f0e8683"), quote: "Musica, memoria e un quartiere che si difende da sé." },
+    f65123301: { img: olfPhoto("1609194243294-41e8564646c2"), quote: "Case basse, sogni alti e poteri nuovi di zecca." },
+    f65123302: { img: olfPhoto("1477882244523-716124bf91a1"), quote: "Dall’altra parte del ponte, la gente si arrangia." },
+    f65123303: { img: olfPhoto("1698543753012-d6d921cb64cd"), quote: "Una scuola per giovani dotati, e un sogno ancora da difendere." },
+    f65123304: { img: olfPhoto("1569328922596-4c04460c91a2"), quote: "Dove si decide chi è un eroe e chi un pericolo." },
+    f65123305: { img: olfPhoto("1771273142770-9af224cf2050"), quote: "Staccionate bianche e risate registrate. Troppo perfetto." },
+    f65123306: { img: olfPhoto("1719858403364-83f7442a197e"), quote: "Sole, nebbia e studi che costruiscono armature." },
+    f65123307: { img: olfPhoto("1509316785289-025f5b846b35"), quote: "Sabbia, basi segrete e cose cadute dal cielo." },
+    f65123308: { img: olfPhoto("1523952578875-e6bb18b26645"), quote: "Dietro la cascata, il futuro è già arrivato." },
+    f65123309: { img: olfPhoto("1514539079130-25950c84af65"), quote: "Un regno di montagne dove ogni cosa ha un padrone." },
+    f65123310: { img: olfPhoto("1745659634688-2f5d606653e4"), quote: "Un piccolo paese con grandi cicatrici." },
+    f65123311: { img: olfPhoto("1502085671122-2d218cd434e6"), quote: "Un’isola per i mutanti: rifugio o gabbia." },
+    f65123312: { img: olfPhoto("1502099530544-2b61cbaed85c"), quote: "Porto basso, città alta. Tutto ha un prezzo." },
+    f65123313: { img: olfPhoto("1746037299553-2134e1aa2e43"), quote: "Si arriva per guarire, si resta per imparare." },
+    f65123314: { img: olfPhoto("1589392997806-0066ab70c2d9"), quote: "Il ponte arcobaleno porta dove gli dei hanno un indirizzo." },
+    f65123315: { img: olfPhoto("1639525558181-79bfd2f10cb5"), quote: "Un impero blu e una guerra che non finisce mai." },
+    f65123316: { img: olfPhoto("1655509206649-a63396bed840"), quote: "Una città dentro la testa di un gigante." },
+    f65123317: { img: olfPhoto("1447433589675-4aaa569f3e05"), quote: "Sulla faccia nascosta, qualcuno osserva." },
+    f65123318: { img: olfPhoto("1608178398319-48f814d0750c"), quote: "Stelle, navi e chi è caduto dal cielo." },
+    f65123319: { img: olfPhoto("1574091101798-a51d50ed3d0c"), quote: "1941: il mondo ha bisogno di una sentinella." },
+    f65123320: { img: olfPhoto("1772132823993-e0cb98edf929"), quote: "Spie, muri e segreti sepolti negli anni Sessanta." },
+    f65123321: { img: olfPhoto("1786475319007-b7df335650fb"), quote: "Nueva York, neon e corporazioni." },
+    f65123322: { img: olfPhoto("1704893287279-7292d4285ff8"), quote: "Futuri che qualcuno cerca ancora di cambiare." },
+    f65123323: { img: olfPhoto("1533749047139-189de3cf06d3"), quote: "Dove il tempo si ferma, e qualcuno prende appunti." },
+    f65123324: { img: olfPhoto("1556388275-bb5585725aca"), quote: "Oltre la magia c’è solo fame." },
+    f65123325: { img: olfPhoto("1706800696671-570820e7ff39"), quote: "Un universo al contrario, oltre un portale." },
+    f65123326: { img: olfPhoto("1714625053271-44c7dad11629"), quote: "Il riflesso del mondo, dove nessuno ti sente." },
+    f65123327: { img: olfPhoto("1634016872658-c6f0186d950f"), quote: "Un mondo cucito con i pezzi di altri mondi." },
+    f65123328: { img: olfPhoto("1545431613-51ec097943c6"), quote: "E se…? Ogni scelta apre una Terra nuova." },
+    f65123329: { img: olfPhoto("1555992336-fb0d29498b13"), quote: "Fuori gioco: film, fumetti e teorie impossibili." },
+    f65123330: { img: olfPhoto("1511882150382-421056c89033"), quote: "Giochi, sondaggi e contest della community." },
+    f65123331: { img: olfPhoto("1574267432553-4b4628081c31"), quote: "Storie finite, custodite per sempre." },
   },
 };
 (function (c) {
@@ -230,21 +230,21 @@ var WG_CONFIG = {
     return { k: k, n: n, re: re, name: name, land: land, kanji: rn, c: c, f: LC, svg: svg };
   }
   var VILL = [
-    god("young", 10, "YA", "Young Avengers", "La nuova generazione", "#5FD6FF", /young|giovani vendicator/, '<path d="M12 3.5l1.8 4.3 4.6.4-3.5 3 1.1 4.6L12 13.4l-4 2.4 1.1-4.6-3.5-3 4.6-.4z"/><path d="M5 20h14"/>'),
-    god("avengers", 1, "AV", "Avengers", "I più potenti eroi della Terra", "#4D7CFF", /avenger|vendicator/, '<path d="M12 2.5l2.6 6.1 6.4.6-4.9 4.3 1.5 6.5L12 16.6 6.4 20l1.5-6.5L3 9.2l6.4-.6z"/>'),
-    god("xmen", 2, "XM", "X-Men", "La scuola del sogno di Xavier", "#FFC24B", /x-?men|x men|xavier/, '<path d="M8 3c0 4 8 5 8 9s-8 5-8 9"/><path d="M16 3c0 4-8 5-8 9s8 5 8 9"/><path d="M9 6.5h6M8.3 12h7.4M9 17.5h6"/>'),
-    god("f4", 3, "F4", "Fantastici Quattro", "La prima famiglia dell’avventura", "#3FA9FF", /fantastic|quattro|fantastici|f4/, '<circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>'),
-    god("hellfire", 4, "HC", "Club Infernale", "Potere, denaro e scacchi umani", "#E8457A", /hellfire|infernal|club inf/, '<path d="M5 20h14M6.5 20l-1-9 4 3L12 7l2.5 7 4-3-1 9"/><circle cx="12" cy="4.5" r="1.4"/>'),
-    god("brotherhood", 5, "CM", "Confraternita dei mutanti", "Mutanti che non chiedono permesso", "#9B6BFF", /confratern|fratellanza|brotherhood/, '<path d="M6 4v8a6 6 0 0 0 12 0V4"/><path d="M6 4h4v8a2 2 0 0 0 4 0V4h4"/><path d="M6 8h4M14 8h4"/>'),
-    god("shield", 6, "SH", "S.H.I.E.L.D.", "L’agenzia che veglia nell’ombra", "#8FA4C4", /s\.?h\.?i\.?e\.?l\.?d|agenzia/, '<path d="M12 3 4.5 6v5.5c0 4.6 3.2 7.7 7.5 9.5 4.3-1.8 7.5-4.9 7.5-9.5V6z"/><path d="M8.5 12.5l2.4 2.4 4.6-5"/>'),
-    god("hydra", 7, "HY", "Hydra", "Taglia una testa…", "#3BBF72", /hydra|idra/, '<path d="M12 21v-8M12 13c0-4-4-4-5-8M12 13c0-4 4-4 5-8M12 13V4"/><circle cx="7" cy="4.5" r="1.2"/><circle cx="17" cy="4.5" r="1.2"/><circle cx="12" cy="3.5" r="1.2"/>'),
-    god("defenders", 8, "DF", "Difensori", "Eroi di strada, giustizia di quartiere", "#FF7A3D", /defender|difensor/, '<path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 10V5a1.5 1.5 0 0 1 3 0v5M13 10V6a1.5 1.5 0 0 1 3 0v5M16 11V8.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7c-3 0-5-1.6-6-4l-1.5-4a1.6 1.6 0 0 1 3-1.2L7 14"/>'),
-    god("guardians", 9, "GG", "Guardiani della Galassia", "Mercenari con un cuore, quasi sempre", "#FF9F43", /guardian|galassi/, '<circle cx="12" cy="12" r="5"/><path d="M2.5 13.5c3.5 2.5 15.5-1.8 19-5.2"/><circle cx="19" cy="5" r=".9"/><circle cx="5" cy="19" r=".9"/>'),
-    god("inhumans", 11, "IN", "Inumani", "La famiglia reale di Attilan", "#C77DFF", /inuman|inhuman|attilan/, '<path d="M12 2.5 18 9l-6 12.5L6 9z"/><path d="M6 9h12M12 2.5v19"/>'),
-    god("solo", 0, "—", "Indipendente", "Nessuna squadra, nessun padrone", "#A7B0C8", /indipendent|solitar|nessun|solo/, '<path d="M4 9c4-2 12-2 16 0-1 6-4 9-8 9s-7-3-8-9z"/><path d="M8 11.5h2.5M13.5 11.5H16"/>'),
+    god("young", 10, "YA", "Young Avengers", "La nuova generazione", "#C9A27E", /young|giovani vendicator/, '<path d="M12 3.5l1.8 4.3 4.6.4-3.5 3 1.1 4.6L12 13.4l-4 2.4 1.1-4.6-3.5-3 4.6-.4z"/><path d="M5 20h14"/>'),
+    god("avengers", 1, "AV", "Avengers", "I più potenti eroi della Terra", "#C0303A", /avenger|vendicator/, '<path d="M12 2.5l2.6 6.1 6.4.6-4.9 4.3 1.5 6.5L12 16.6 6.4 20l1.5-6.5L3 9.2l6.4-.6z"/>'),
+    god("xmen", 2, "XM", "X-Men", "La scuola del sogno di Xavier", "#C29A44", /x-?men|x men|xavier/, '<path d="M8 3c0 4 8 5 8 9s-8 5-8 9"/><path d="M16 3c0 4-8 5-8 9s8 5 8 9"/><path d="M9 6.5h6M8.3 12h7.4M9 17.5h6"/>'),
+    god("f4", 3, "F4", "Fantastici Quattro", "La prima famiglia dell’avventura", "#9EA7B3", /fantastic|quattro|fantastici|f4/, '<circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>'),
+    god("hellfire", 4, "HC", "Club Infernale", "Potere, denaro e scacchi umani", "#8E2433", /hellfire|infernal|club inf/, '<path d="M5 20h14M6.5 20l-1-9 4 3L12 7l2.5 7 4-3-1 9"/><circle cx="12" cy="4.5" r="1.4"/>'),
+    god("brotherhood", 5, "CM", "Confraternita dei mutanti", "Mutanti che non chiedono permesso", "#8A6A8C", /confratern|fratellanza|brotherhood/, '<path d="M6 4v8a6 6 0 0 0 12 0V4"/><path d="M6 4h4v8a2 2 0 0 0 4 0V4h4"/><path d="M6 8h4M14 8h4"/>'),
+    god("shield", 6, "SH", "S.H.I.E.L.D.", "L’agenzia che veglia nell’ombra", "#7E8893", /s\.?h\.?i\.?e\.?l\.?d|agenzia/, '<path d="M12 3 4.5 6v5.5c0 4.6 3.2 7.7 7.5 9.5 4.3-1.8 7.5-4.9 7.5-9.5V6z"/><path d="M8.5 12.5l2.4 2.4 4.6-5"/>'),
+    god("hydra", 7, "HY", "Hydra", "Taglia una testa…", "#6E7F5E", /hydra|idra/, '<path d="M12 21v-8M12 13c0-4-4-4-5-8M12 13c0-4 4-4 5-8M12 13V4"/><circle cx="7" cy="4.5" r="1.2"/><circle cx="17" cy="4.5" r="1.2"/><circle cx="12" cy="3.5" r="1.2"/>'),
+    god("defenders", 8, "DF", "Difensori", "Eroi di strada, giustizia di quartiere", "#B07A4E", /defender|difensor/, '<path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 10V5a1.5 1.5 0 0 1 3 0v5M13 10V6a1.5 1.5 0 0 1 3 0v5M16 11V8.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7c-3 0-5-1.6-6-4l-1.5-4a1.6 1.6 0 0 1 3-1.2L7 14"/>'),
+    god("guardians", 9, "GG", "Guardiani della Galassia", "Mercenari con un cuore, quasi sempre", "#C27A4A", /guardian|galassi/, '<circle cx="12" cy="12" r="5"/><path d="M2.5 13.5c3.5 2.5 15.5-1.8 19-5.2"/><circle cx="19" cy="5" r=".9"/><circle cx="5" cy="19" r=".9"/>'),
+    god("inhumans", 11, "IN", "Inumani", "La famiglia reale di Attilan", "#9C8A6E", /inuman|inhuman|attilan/, '<path d="M12 2.5 18 9l-6 12.5L6 9z"/><path d="M6 9h12M12 2.5v19"/>'),
+    god("solo", 0, "—", "Indipendente", "Nessuna squadra, nessun padrone", "#A3A3A8", /indipendent|solitar|nessun|solo/, '<path d="M4 9c4-2 12-2 16 0-1 6-4 9-8 9s-7-3-8-9z"/><path d="M8 11.5h2.5M13.5 11.5H16"/>'),
   ];
-  var NUKE = { k: "altro", name: "Altra affiliazione", land: "Gruppi, agenzie e alleanze", kanji: "✦", c: "#A7B0C8", svg: '<path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/>' };
-  var NONE = { k: "none", name: "", land: "", kanji: "✦", c: "#FF5A4E", svg: '<path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/>' };
+  var NUKE = { k: "altro", name: "Altra affiliazione", land: "Gruppi, agenzie e alleanze", kanji: "✦", c: "#A3A3A8", svg: '<path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/>' };
+  var NONE = { k: "none", name: "", land: "", kanji: "✦", c: "#B8B8BC", svg: '<path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/>' };
   function glyph(v) {
     v = v || NONE;
     return v.svg
@@ -349,27 +349,28 @@ var WG_CONFIG = {
   ];
   function statTiles(c, small) {
     c = c || {};
-    var any = 0,
-      top = "",
-      dt = "";
-    CONTI.forEach(function (k) {
-      var n = snum(c[k[0]]);
-      if (isNaN(n)) return;
-      any++;
-      top += '<div class="ex-ct ex-ct-' + k[0] + '"><b>' + n + "</b><span>" + k[1] + "</span></div>";
-    });
+    var ab = "",
+      ct = "",
+      any = 0;
     DOTI.forEach(function (k) {
       var n = snum(c[k[0]]);
       if (isNaN(n)) return;
       any++;
-      var w = Math.max(0, Math.min(9, n)) / 9 * 100;
-      dt +=
-        '<div class="ex-ab" title="' + k[2] + ": " + n + " · difesa " + (n + 10) + '"><i>' + k[1] + "</i><b>" + n + "</b>" +
-        (small ? "" : "<span>" + k[2] + "<small>" + k[3] + "</small></span>") +
-        '<em><s style="width:' + w.toFixed(0) + '%"></s></em></div>';
+      var w = (Math.max(0, Math.min(8, n)) / 8) * 100;
+      ab += small
+        ? '<div title="' + k[2] + " " + n + " \u00b7 difesa " + (n + 10) + '"><b>' + n + "</b><span>" + k[1] + "</span></div>"
+        : '<div class="ex-ab"><i>' + k[1] + "</i><span><b>" + k[2] + "</b><small>" + k[3] + '</small></span><em><s style="width:' + w.toFixed(0) + '%"></s></em><strong>' + n + "<small>difesa " + (n + 10) + "</small></strong></div>";
+    });
+    CONTI.forEach(function (k) {
+      var n = snum(c[k[0]]);
+      if (isNaN(n)) return;
+      any++;
+      ct += small ? "<span><b>" + n + "</b>" + k[1] + "</span>" : "<div><b>" + n + "</b><span>" + k[1] + "</span></div>";
     });
     if (!any) return "";
-    return '<div class="olf-stats ex-stats' + (small ? "" : " is-big") + '">' + (top ? '<div class="ex-cts">' + top + "</div>" : "") + (dt ? '<div class="ex-abs">' + dt + "</div>" : "") + "</div>";
+    if (small)
+      return '<div class="ex-stats is-mini">' + (ab ? '<div class="av-st av-st-mini ex-mm">' + ab + "</div>" : "") + (ct ? '<p class="ex-mm-c">' + ct + "</p>" : "") + "</div>";
+    return '<div class="ex-stats is-big">' + (ct ? '<div class="av-st ex-cnt">' + ct + "</div>" : "") + (ab ? '<div class="ex-abil">' + ab + "</div>" : "") + "</div>";
   }
   function fatigue() {
     return "";
@@ -999,7 +1000,7 @@ var WG_CONFIG = {
     a.className = "al-brand";
     a.href = "/";
     a.innerHTML =
-      '<span class="al-brand-plate al-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="7.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(-24 20 20)"/><path class="al-dot" d="M31 6.5l1.2 3.3 3.3 1.2-3.3 1.2L31 15.5l-1.2-3.3-3.3-1.2 3.3-1.2z"/></svg></span><span class="al-brand-name">Excelsior<small>L\u2019alba dell\u2019Era degli Eroi</small></span>';
+      '<span class="al-brand-plate al-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="7.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(-24 20 20)"/><path class="al-dot" d="M31 6.5l1.2 3.3 3.3 1.2-3.3 1.2L31 15.5l-1.2-3.3-3.3-1.2 3.3-1.2z"/></svg></span><span class="al-brand-name">Excelsior<small>Terra-616 \u00b7 New York</small></span>';
     bar.insertBefore(a, bar.firstChild);
     var t = document.querySelector(".wg-theme-btn"),
       right = bar.querySelector("ul.right");
@@ -1762,7 +1763,8 @@ var WG_CONFIG = {
     function sheetHtml(x, mid) {
       var F = x.f,
         S = x.s;
-      /* scheda di Excelsior: identita', sistema Marvel Multiverse e racconto */
+      /* scheda di Excelsior: un fascicolo fotografico. Copertina col ritratto, dati,
+         statistiche del Marvel Multiverse, moodboard e racconto */
       var c = {
         villaggio: pick(F, "affiliazione", "squadra", "team", "gruppo"),
         regno: pick(F, "schieramento", "fazione", "lato"),
@@ -1789,56 +1791,70 @@ var WG_CONFIG = {
       var v = villageOf(c) || NONE,
         name = pick(F, "nome") || "Senza nome",
         pic = urls(pick(F, "ritratto"))[0] || "",
-        quote = pick(F, "citazione") || F._quote || "";
+        quote = pick(F, "citazione") || F._quote || "",
+        volto = pick(F, "volto", "prestavolto"),
+        side = window.excSide ? window.excSide(c) : null,
+        tid = (location.search.match(/[?&]t=([0-9]+)/) || [])[1] || "",
+        num = tid ? String(+tid % 10000).padStart(4, "0") : "0000";
       var mood = urls(pick(F, "moodboard", "immagini", "galleria"));
       var ms = secOf(S, /^moodboard|^immagini|^galleria/);
       if (ms) mood = mood.concat(urls(ms.body.join(" ")));
       var age = c.eta ? (/^[0-9]+$/.test(c.eta.trim()) ? c.eta.trim() + " anni" : c.eta) : "";
-      var h = '<div class="al3-sheet av-sheet" style="--vc:' + v.c + '">';
+      var h = '<div class="al3-sheet av-sheet ex-ds" style="--vc:' + v.c + '">';
+      /* copertina */
+      h += '<header class="ex-ds-cover"><figure class="ex-ds-pic' + (pic ? "" : " is-none") + '">' + (pic ? '<img src="' + esc(pic) + '" alt="Ritratto di ' + esc(name) + '">' : "<i>" + esc(name.charAt(0)) + "</i>") + crest(v) + "</figure>";
       h +=
-        '<div class="al3-sh-hero av-shero"><figure class="av-pic' +
-        (pic ? "" : " av-pic-none") +
-        '">' +
-        (pic ? '<img src="' + esc(pic) + '" alt="">' : "") +
-        crest(v, pic ? "" : "al-crest-big") +
-        "</figure>";
-      h +=
-        '<div class="al3-sh-id"><span class="al-kick">Scheda personaggio</span><h2>' +
-        esc(name) +
-        '</h2><p class="al3-sh-sub">' +
-        esc(olfSub(c, v)) +
-        "</p>";
-      if (quote) h += "<blockquote>" + esc(quote) + "</blockquote>";
-      h += '<div class="al3-ids av-ids">';
+        '<div class="ex-ds-id"><p class="ex-ds-k"><b>Fascicolo</b><span>N&deg; ' + num + "</span><span>Terra-616</span>" + (side ? '<span class="ex-al is-' + side.k + '">' + esc(side.n) + "</span>" : "") + "</p>" +
+        "<h2>" + esc(name) + "</h2>" +
+        (c.alias ? '<p class="ex-ds-alias">' + esc(c.alias) + "</p>" : "") +
+        (quote ? "<blockquote>" + esc(quote) + "</blockquote>" : "");
+      h += '<dl class="ex-ds-data">';
       [
-        ["gate", "Affiliazione", v.name || c.villaggio, v.f],
-        ["rank", "Origine", c.ruolo],
-        ["pin", "Schieramento", c.regno],
-        ["home", "Base", c.natale],
-        ["scroll", "Occupazione", c.casata],
-        ["cal", "Et\u00e0", age],
+        ["Affiliazione", v.name || c.villaggio, v.f],
+        ["Origine", c.ruolo],
+        ["Base", c.natale],
+        ["Occupazione", c.casata],
+        ["Età", age],
+        ["Volto", volto],
       ].forEach(function (t) {
-        if (!t[2]) return;
-        var inner = ico(t[0]) + "<span>" + t[1] + "</span><b>" + esc(t[2]) + "</b>";
-        h += t[3]
-          ? '<a class="al3-idt" href="' + sec(t[3]) + '" title="Vai a ' + esc(v.land || "") + '">' + inner + "</a>"
-          : '<div class="al3-idt">' + inner + "</div>";
+        if (!t[1]) return;
+        h += "<div><dt>" + t[0] + "</dt><dd>" + (t[2] ? '<a href="' + sec(t[2]) + '">' + esc(t[1]) + "</a>" : esc(t[1])) + "</dd></div>";
       });
-      h +=
-        '</div><div class="al3-traits av-traits"><div><span>' +
-        ico("spark") +
-        "Poteri</span><p>" +
-        esc(c.stile || "-") +
-        "</p></div><div><span>" +
-        ico("heart") +
-        "Debolezza</span><p>" +
-        esc(c.atteggiamento || "-") +
-        "</p></div>" +
-        (c.tratti ? "<div><span>" + ico("star") + "Tratti</span><p>" + esc(c.tratti) + "</p></div>" : "") +
-        (c.tag ? "<div><span>" + ico("tag") + "Tag</span><p>" + esc(c.tag) + "</p></div>" : "") +
-        "</div></div></div>";
+      h += "</dl></div></header>";
+      /* statistiche */
       var doti = AL.statTiles(c, false);
-      if (doti) h += '<section class="al3-sh-sec olf-sh-doti"><h3 class="al-box-h">Statistiche &middot; Marvel Multiverse</h3>' + doti + "</section>";
+      if (doti) h += '<section class="al3-sh-sec olf-sh-doti ex-ds-sec"><h3 class="al-box-h"><span>Profilo</span>Marvel Multiverse</h3>' + doti + "</section>";
+      /* moodboard e tratti, affiancati */
+      var tr =
+        '<div class="ex-ds-traits">' +
+        [
+          ["Poteri", c.stile],
+          ["Debolezza", c.atteggiamento],
+          ["Tratti", c.tratti],
+          ["Tag", c.tag],
+        ]
+          .filter(function (t) {
+            return t[1];
+          })
+          .map(function (t) {
+            return "<div><span>" + t[0] + "</span><p>" + esc(t[1]) + "</p></div>";
+          })
+          .join("") +
+        "</div>";
+      h +=
+        '<section class="ex-ds-band' + (mood.length ? "" : " no-mood") + '">' +
+        (mood.length
+          ? '<div class="ex-ds-mood"><h3 class="al-box-h"><span>Moodboard</span>' + esc(name.split(" ")[0]) + '</h3><div class="al3-mood ex-mood n' + Math.min(9, mood.length) + '">' +
+            mood
+              .slice(0, 9)
+              .map(function (u) {
+                return '<a href="' + esc(u) + '" target="_blank" rel="noopener"><img src="' + esc(u) + '" alt="" loading="lazy"></a>';
+              })
+              .join("") +
+            "</div></div>"
+          : "") +
+        '<div class="ex-ds-side"><h3 class="al-box-h"><span>In breve</span>Poteri e tratti</h3>' + tr + "</div></section>";
+      /* racconto */
       var T = [
         ["aspetto", "Aspetto", "eye"],
         ["carattere", "Carattere", "heart"],
@@ -1850,54 +1866,23 @@ var WG_CONFIG = {
         .filter(function (t) {
           return t[0];
         });
-      if (T.length || mood.length) {
-        h += '<div class="al3-sh-tabs"><div class="al3-tabbar" role="tablist">';
+      if (T.length) {
+        h += '<div class="al3-sh-tabs ex-ds-tabs"><div class="al3-tabbar" role="tablist">';
         T.forEach(function (t, i) {
-          h += '<button type="button" class="al3-tab" role="tab" aria-selected="' + (i === 0) + '">' + ico(t[2]) + t[1] + "</button>";
+          h += '<button type="button" class="al3-tab" role="tab" aria-selected="' + (i === 0) + '">' + t[1] + "</button>";
         });
-        if (mood.length) h += '<button type="button" class="al3-tab" role="tab" aria-selected="' + !T.length + '">' + ico("grid") + "Moodboard</button>";
         h += "</div>";
         T.forEach(function (t, i) {
-          h +=
-            '<div class="al3-pane' +
-            (t[1] === "Storia" ? " av-story" : "") +
-            '"' +
-            (i ? " hidden" : "") +
-            ">" +
-            (t[1] === "Storia" ? story(t[0].body) : paras(t[0].body)) +
-            "</div>";
+          h += '<div class="al3-pane' + (t[1] === "Storia" ? " av-story" : "") + '"' + (i ? " hidden" : "") + ">" + (t[1] === "Storia" ? story(t[0].body) : paras(t[0].body)) + "</div>";
         });
-        if (mood.length)
-          h +=
-            '<div class="al3-pane"' +
-            (T.length ? " hidden" : "") +
-            '><div class="al3-mood">' +
-            mood
-              .slice(0, 9)
-              .map(function (u) {
-                return '<a href="' + esc(u) + '" target="_blank" rel="noopener"><img src="' + esc(u) + '" alt="" loading="lazy"></a>';
-              })
-              .join("") +
-            "</div></div>";
         h += "</div>";
       }
       var dn = secOf(S, /^poteri|^potere|^doni|^magia/),
         cn = secOf(S, /^legami|^connession|^relazioni/);
-      if (dn && sheetLines(dn).length)
-        h +=
-          '<section class="al3-sh-sec"><h3 class="al-box-h">' +
-          ico("spark") +
-          "Poteri</h3>" +
-          '<div class="av-ft">' +
-          richBody(dn.body, true) +
-          "</div></section>";
+      if (dn && sheetLines(dn).length) h += '<section class="al3-sh-sec ex-ds-sec"><h3 class="al-box-h"><span>Capitolo</span>Poteri</h3><div class="av-ft">' + richBody(dn.body, true) + "</div></section>";
       h +=
-        '<section class="al3-sh-sec"><h3 class="al-box-h">' +
-        ico("link") +
-        "Legami</h3>" +
-        (cn && sheetLines(cn).length
-          ? '<div class="av-conns">' + sheetLines(cn).map(connCard).join("") + "</div>"
-          : '<p class="al3-note">Legami non ancora indicati.</p>') +
+        '<section class="al3-sh-sec ex-ds-sec"><h3 class="al-box-h"><span>Rubrica</span>Legami</h3>' +
+        (cn && sheetLines(cn).length ? '<div class="av-conns">' + sheetLines(cn).map(connCard).join("") + "</div>" : '<p class="al3-note">Legami non ancora indicati.</p>') +
         "</section>";
       h +=
         '<footer class="al3-sh-foot">' +
@@ -1907,7 +1892,7 @@ var WG_CONFIG = {
         '"><b>' +
         esc(pick(F, "interpretato da") || "") +
         "</b></a></span>" +
-        (pick(F, "volto", "prestavolto") ? "<span>Volto: <b>" + esc(pick(F, "volto", "prestavolto")) + "</b></span>" : "") +
+        (volto ? "<span>Volto: <b>" + esc(volto) + "</b></span>" : "") +
         "</footer>";
       return h + "</div>";
     }
@@ -3549,16 +3534,16 @@ var WG_CONFIG = {
       }
     }
     var JUMPS = [
-      ["f65116486", "Benvenuto", "B"],
-      ["f65123292", "Schedario", "S"],
-      ["f65123297", "New York", "N"],
-      ["f65123303", "Stati Uniti", "U"],
-      ["f65123308", "Il mondo", "M"],
-      ["f65123314", "Fuori dal pianeta", "\u2726"],
-      ["f65123319", "Passato e futuro", "T"],
-      ["f65123324", "Realt\u00e0 alternative", "\u221e"],
-      ["f65123329", "Fuori dal gioco", "F"],
-      ["al-registry", "Registro di Excelsior", "R"],
+      ["f65116486", "Benvenuto", "01"],
+      ["f65123292", "Schedario", "02"],
+      ["f65123297", "New York", "03"],
+      ["f65123303", "Stati Uniti", "04"],
+      ["f65123308", "Il mondo", "05"],
+      ["f65123314", "Fuori dal pianeta", "06"],
+      ["f65123319", "Passato e futuro", "07"],
+      ["f65123324", "Realt\u00e0 alternative", "08"],
+      ["f65123329", "Fuori dal gioco", "09"],
+      ["al-registry", "Registro di Excelsior", "\u2726"],
     ];
     function rail() {
       if (d.body.classList.contains("guest") || q("#al-rail")) return;
@@ -8650,10 +8635,10 @@ var WG_CONFIG = {
 })();
 
 /* =====================================================================
-   EXCELSIOR - l'Era degli Eroi
-   Retro-futuro e Y2K: icone a linea, medaglioni sulle sezioni, l'ora di New York,
-   in homepage i contatori, le carte olografiche dei nuovi arrivi, lo Schedario
-   con le quattro stanze e la galleria dei Prestavolti.
+   EXCELSIOR - i dettagli
+   Icone a linea, l'ora e il meteo di New York, chi c'e' in citta', il censimento,
+   il cast dei nuovi arrivi, il nastro dell'ultim'ora, la data del Quotidiano e la
+   galleria dei Prestavolti.
    ===================================================================== */
 (function () {
   "use strict";
@@ -8675,33 +8660,32 @@ var WG_CONFIG = {
     });
   }
 
-  /* ---------- tema: lato eroi (giorno) e lato villain (notte) ---------- */
+  /* ---------- tema: notte e giorno ---------- */
   function isDay() {
     return H.classList.contains("wg-light");
   }
   function themeNames() {
     qa(".wg-theme-btn, .al-theme button, .al-theme a").forEach(function (b) {
-      var t = isDay() ? "Lato eroi: passa al lato villain" : "Lato villain: passa al lato eroi";
+      var t = isDay() ? "Giorno: passa alla notte" : "Notte: passa al giorno";
       b.setAttribute("title", t);
       b.setAttribute("aria-label", t);
     });
-    qa("[data-ex-side]").forEach(function (s) {
-      s.textContent = isDay() ? "Lato eroi" : "Lato villain";
-    });
-    qa("[data-ex-switch]").forEach(function (s) {
-      s.textContent = isDay() ? "Passa al lato villain" : "Passa al lato eroi";
-    });
   }
-  function flip() {
-    var b = q(".wg-topbar .al-theme button") || q(".wg-theme-btn");
-    if (b) b.click();
-    setTimeout(themeNames, 60);
-  }
-  if ("MutationObserver" in window)
-    new MutationObserver(themeNames).observe(H, { attributes: true, attributeFilter: ["class"] });
+  if ("MutationObserver" in window) new MutationObserver(themeNames).observe(H, { attributes: true, attributeFilter: ["class"] });
 
   /* ---------- icone di linea ---------- */
   var ICO = {
+    skyline: "M2 21h20M4 21V12h3v9M7 21V7h4v14M11 21v-6h3v6M14 21V9l2-3 2 3v12M18 21v-8h3v8M9 4v3M16 3v3",
+    cloud: "M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 18z",
+    rain: "M7 15h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 15zM8 18l-1 3M12 18l-1 3M16 18l-1 3",
+    snow: "M7 15h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 15zM8 19h.01M12 21h.01M16 19h.01M10 21h.01M14 19h.01",
+    storm: "M7 15h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 15zM12 15l-2 4h3l-2 4",
+    fog: "M4 9h16M2 13h20M5 17h14M8 21h8",
+    partly: "M8 4v1M3.5 6.5l.7.7M2 11h1M12.5 6.5l-.7.7M5.5 11a2.5 2.5 0 0 1 4.6-1.4M9 20h9a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.5 1.3A2.9 2.9 0 0 0 9 20z",
+    nightc: "M14 3.5A6 6 0 0 0 19.5 11 6 6 0 0 1 14 3.5zM8 20h9a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.5 1.3A2.9 2.9 0 0 0 8 20z",
+    grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
+    archive: "M3 4h18v4H3zM5 8v12h14V8M10 12h4",
+    pulse: "M2 12h4l3-7 4 14 3-7h6",
     scroll: "M7 4h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2h4M11 9h5M11 13h5",
     quill: "M20 3C13 4 8 9 6 16l-1 4 4-1c7-2 12-7 13-14zM5 20l9-9M9 15h4",
     hourglass: "M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9",
@@ -8760,64 +8744,27 @@ var WG_CONFIG = {
       s.innerHTML = ico(s.getAttribute("data-ico"));
     });
   }
-  var SICO = {
-    "65116486": "bell", "65116487": "hand", "65116488": "handshake",
-    "65123292": "book", "65123293": "scroll", "65123294": "hourglass", "65123295": "mask", "65123296": "link",
-    "65123297": "tower", "65123298": "rooftop", "65123299": "lantern", "65123300": "note", "65123301": "globe", "65123302": "bridge",
-    "65123303": "school", "65123304": "capitol", "65123305": "house", "65123306": "sun", "65123307": "cactus",
-    "65123308": "leaf", "65123309": "castle", "65123310": "flag", "65123311": "island", "65123312": "anchor", "65123313": "eye",
-    "65123314": "bolt", "65123315": "planet", "65123316": "helmet", "65123317": "moon", "65123318": "rocket",
-    "65123319": "radio", "65123320": "eye", "65123321": "city", "65123322": "ruins", "65123323": "clock",
-    "65123324": "spiral", "65123325": "portal", "65123326": "mirror", "65123327": "puzzle", "65123328": "prism",
-    "65123329": "chat", "65123330": "trophy", "65123331": "film",
-  };
-  var NY = ["65123297", "65123298", "65123299", "65123300", "65123301", "65123302"];
 
-  /* ---------- schede delle sezioni: medaglione con l'icona, New York in primo piano ---------- */
-  function cards() {
-    qa("li.wg-card").forEach(function (li) {
-      if (li.getAttribute("data-ex")) return;
-      li.setAttribute("data-ex", "1");
-      var sid = (li.id || "").replace(/\D/g, "");
-      if (SICO[sid]) {
-        var mi = d.createElement("span");
-        mi.className = "ex-cico";
-        mi.setAttribute("aria-hidden", "true");
-        mi.innerHTML = ico(SICO[sid]);
-        li.insertBefore(mi, li.firstChild);
-      }
-      if (NY.indexOf(sid) >= 0) li.classList.add("ex-ny");
-      var cfg = ((window.WG_CONFIG || {}).sections || {})["f" + sid] || {};
-      if (cfg.quote && !q(".ex-quote", li)) {
-        var top = q(".wg-card-top", li);
-        if (top) top.insertAdjacentHTML("beforeend", '<p class="ex-quote">' + esc(cfg.quote) + "</p>");
-      }
-    });
-  }
-  function catNumbers() {
-    qa(".board > li.skin_tbl").forEach(function (cat, i) {
-      if (cat.getAttribute("data-exn")) return;
-      cat.setAttribute("data-exn", "1");
-      var t = q(".mtitle", cat);
-      if (t) t.setAttribute("data-n", (i + 1 < 10 ? "0" : "") + (i + 1));
-    });
-  }
-
-  /* ---------- l'ora di New York ---------- */
-  function nyTime() {
+  /* ---------- l'ora e la data di New York ---------- */
+  function nyFmt(o) {
     try {
-      return new Intl.DateTimeFormat("it-IT", { timeZone: "America/New_York", hour: "2-digit", minute: "2-digit" }).format(new Date());
+      return new Intl.DateTimeFormat("it-IT", Object.assign({ timeZone: "America/New_York" }, o)).format(new Date());
     } catch (e) {
       return "";
     }
   }
   function clock() {
-    var c = qa("[data-ex-clock]");
-    if (!c.length) return;
+    var c = qa("[data-ex-clock]"),
+      dt = qa("[data-ex-date]");
+    if (!c.length && !dt.length) return;
     function tick() {
-      var t = nyTime();
+      var t = nyFmt({ hour: "2-digit", minute: "2-digit" });
       c.forEach(function (x) {
         x.textContent = t;
+      });
+      var dd = "New York, " + nyFmt({ weekday: "long", day: "numeric", month: "long", year: "numeric" });
+      dt.forEach(function (x) {
+        x.textContent = dd;
       });
     }
     tick();
@@ -8825,6 +8772,87 @@ var WG_CONFIG = {
       clock.on = 1;
       setInterval(tick, 20000);
     }
+  }
+
+  /* ---------- il meteo di New York (Open-Meteo, senza chiavi), tenuto da parte per 20 minuti ---------- */
+  var WX = [
+    [[0], "Sereno", "sun", "nightc"],
+    [[1, 2], "Poco nuvoloso", "partly", "nightc"],
+    [[3], "Coperto", "cloud", "cloud"],
+    [[45, 48], "Nebbia", "fog", "fog"],
+    [[51, 53, 55, 56, 57], "Pioviggine", "rain", "rain"],
+    [[61, 63, 65, 66, 67, 80, 81, 82], "Pioggia", "rain", "rain"],
+    [[71, 73, 75, 77, 85, 86], "Neve", "snow", "snow"],
+    [[95, 96, 99], "Temporale", "storm", "storm"],
+  ];
+  function wxPaint(j) {
+    var cu = (j && j.current) || {},
+      code = +cu.weather_code,
+      day = +cu.is_day === 1,
+      w = WX.filter(function (x) {
+        return x[0].indexOf(code) >= 0;
+      })[0] || [[], "Cielo di citt\u00e0", "cloud", "cloud"];
+    qa('[data-ex-wx="t"]').forEach(function (x) {
+      x.textContent = isFinite(cu.temperature_2m) ? Math.round(cu.temperature_2m) + "\u00b0" : "--\u00b0";
+    });
+    qa('[data-ex-wx="d"]').forEach(function (x) {
+      x.textContent = w[1] + (day ? "" : " \u00b7 notte");
+    });
+    qa('[data-ex-wx="w"]').forEach(function (x) {
+      x.textContent = isFinite(cu.wind_speed_10m) ? Math.round(cu.wind_speed_10m) + " km/h" : "\u2013";
+    });
+    qa('[data-ex-wx="i"]').forEach(function (x) {
+      x.innerHTML = ico(day ? w[2] : w[3]);
+    });
+  }
+  function weather() {
+    if (!q("[data-ex-wx]") || weather.on) return;
+    weather.on = 1;
+    var key = "exc:wx",
+      old = null;
+    try {
+      old = JSON.parse(sessionStorage.getItem(key) || "null");
+    } catch (e) {}
+    if (old && Date.now() - old.at < 20 * 60000) {
+      wxPaint(old.j);
+      return;
+    }
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.006&current=temperature_2m,weather_code,wind_speed_10m,is_day&timezone=America%2FNew_York")
+      .then(function (r) {
+        return r.json();
+      })
+      .then(function (j) {
+        wxPaint(j);
+        try {
+          sessionStorage.setItem(key, JSON.stringify({ at: Date.now(), j: j }));
+        } catch (e) {}
+      })
+      .catch(function () {
+        qa('[data-ex-wx="d"]').forEach(function (x) {
+          x.textContent = "Segnale disturbato";
+        });
+      });
+  }
+
+  /* ---------- chi c'e' in citta': gli utenti online della homepage ---------- */
+  function online() {
+    var box = q("[data-ex-online]");
+    if (!box || box.getAttribute("data-on")) return;
+    var us = qa(".stats ol.users > li > a, .stats .users a[href*='MID=']");
+    var seen = {},
+      list = [];
+    us.forEach(function (a) {
+      var n = (a.textContent || "").trim();
+      if (!n || seen[n]) return;
+      seen[n] = 1;
+      list.push('<li><a href="' + esc(a.getAttribute("href")) + '">' + esc(n) + "</a></li>");
+    });
+    var g = q(".stats .online_guests"),
+      gn = g ? +((g.textContent || "").match(/\d+/) || [0])[0] : 0;
+    if (gn) list.push('<li class="is-none">' + gn + (gn === 1 ? " visitatore" : " visitatori") + "</li>");
+    if (!list.length && !q(".stats")) return;
+    box.setAttribute("data-on", "1");
+    box.innerHTML = list.length ? list.join("") : '<li class="is-none">Strade vuote, per ora.</li>';
   }
 
   /* nelle discussioni di gioco il testo diventa racconto */
@@ -8837,14 +8865,11 @@ var WG_CONFIG = {
   function decorate() {
     gameTopic();
     themeNames();
-    cards();
-    catNumbers();
   }
 
   /* =====================================================================
      HOMEPAGE
      ===================================================================== */
-
   /* ---------- i personaggi approvati (una volta sola per pagina) ---------- */
   var castP = null;
   function cast() {
@@ -8864,31 +8889,25 @@ var WG_CONFIG = {
     return Promise.resolve([]);
   }
 
-  /* ---------- l'Era in cifre: contatori a cristalli liquidi ---------- */
-  function pad(n, w) {
-    n = String(Math.max(0, n | 0));
-    while (n.length < w) n = "0" + n;
-    return n;
-  }
-  function lcd() {
+  /* ---------- il censimento ---------- */
+  function census() {
     var box = q(".ex-census");
     if (!box || box.getAttribute("data-on")) return;
     box.setAttribute("data-on", "1");
-    function put(k, n, w) {
-      var b = q('.ex-lcd-n[data-k="' + k + '"]', box);
+    function put(k, n) {
+      var b = q('[data-k="' + k + '"]', box);
       if (!b) return;
-      b.setAttribute("data-ghost", new Array(w + 1).join("8"));
-      var cur = 0,
-        to = n | 0;
-      if (RM || !to) {
-        b.textContent = pad(to, w);
+      var to = n | 0,
+        cur = 0;
+      if (RM || to < 2) {
+        b.textContent = to;
         return;
       }
       var t = setInterval(function () {
         cur++;
-        b.textContent = pad(cur, w);
+        b.textContent = cur;
         if (cur >= to) clearInterval(t);
-      }, Math.max(30, 600 / to));
+      }, Math.max(40, 700 / to));
     }
     var scenes = 0,
       ids = (window.WG_CONFIG && window.WG_CONFIG.turnSections) || [];
@@ -8897,7 +8916,7 @@ var WG_CONFIG = {
         m = c && (c.textContent || "").match(/(\d+)\s*discuss/i);
       if (m) scenes += +m[1];
     });
-    put("scene", scenes, 3);
+    put("scene", scenes);
     cast().then(function (list) {
       var h = 0,
         v = 0;
@@ -8906,13 +8925,13 @@ var WG_CONFIG = {
         if (s && s.k === "villain") v++;
         else if (s && (s.k === "eroe" || s.k === "anti")) h++;
       });
-      put("eroi", h, 3);
-      put("villain", v, 3);
-      put("pg", list.length, 3);
+      put("eroi", h);
+      put("villain", v);
+      put("pg", list.length);
     });
   }
 
-  /* ---------- nuovi arrivi: carte olografiche ---------- */
+  /* ---------- il cast: i nuovi arrivi, come i titoli di testa ---------- */
   function arrivals() {
     var box = q(".ex-cards");
     if (!box || box.getAttribute("data-on")) return;
@@ -8930,14 +8949,14 @@ var WG_CONFIG = {
       box.innerHTML = last
         .map(function (c, i) {
           var v = (window.NR && window.NR.villageOf(c)) || (window.NR && window.NR.NONE) || {},
-            s = window.excSide ? window.excSide(c) : null,
             rk = window.NR ? window.NR.snum(c.rango) : NaN;
           return (
-            '<a class="ex-card' + (s ? " is-" + s.k : "") + '" href="' + esc((c.sheet && c.sheet.href) || "/?act=Profile&MID=" + c.mid) + '" style="--vc:' + esc(v.c || "#ff5a4e") + ";--i:" + i + '" title="' + esc(c.nome) + '">' +
-            '<span class="ex-card-pic"><img src="' + esc(c.ritratto) + '" alt="Ritratto di ' + esc(c.nome) + '" loading="lazy"><i class="ex-holo" aria-hidden="true"></i></span>' +
-            (isNaN(rk) ? "" : '<span class="ex-card-rk"><small>rango</small>' + rk + "</span>") +
-            '<span class="ex-card-t"><b>' + esc(c.nome) + "</b><small>" + esc(c.alias || v.name || "") + "</small></span>" +
+            '<a class="ex-card" href="' + esc((c.sheet && c.sheet.href) || "/?act=Profile&MID=" + c.mid) + '" style="--vc:' + esc(v.c || "#a3a3a8") + '" title="' + esc(c.nome) + '">' +
+            '<img src="' + esc(c.ritratto) + '" alt="Ritratto di ' + esc(c.nome) + '" loading="lazy">' +
+            '<span class="ex-card-n">N&deg; ' + (i + 1 < 10 ? "0" : "") + (i + 1) + "</span>" +
+            (isNaN(rk) ? "" : '<span class="ex-card-rk">Rango ' + rk + "</span>") +
             (v.n ? '<span class="ex-card-team" title="' + esc(v.name) + '">' + esc(v.kanji) + "</span>" : "") +
+            '<span class="ex-card-t"><b>' + esc(c.nome) + "</b><small>" + esc(c.alias || v.name || "") + "</small></span>" +
             "</a>"
           );
         })
@@ -8945,63 +8964,15 @@ var WG_CONFIG = {
     });
   }
 
-  /* ---------- il notiziario: il nastro scorre senza fine ---------- */
+  /* ---------- l'ultim'ora: il nastro scorre senza fine ---------- */
   function ticker() {
-    var t = q(".ex-ticker-in");
-    if (!t || t.getAttribute("data-on")) return;
-    t.setAttribute("data-on", "1");
-    t.innerHTML += t.innerHTML;
-  }
-
-  /* ---------- pulsanti della homepage ---------- */
-  d.addEventListener("click", function (e) {
-    var b = e.target.closest ? e.target.closest("[data-exa]") : null;
-    if (!b) return;
-    var a = b.getAttribute("data-exa");
-    if (a === "side") {
-      e.preventDefault();
-      flip();
-    }
-  });
-
-  /* ---------- lo Schedario: una scheda sola con le quattro stanze ---------- */
-  var SCHED = "65123292",
-    SUBS = [
-      ["65123293", "Schede approvate", "scroll", "personaggi in scena", "personaggio in scena"],
-      ["65123294", "Schede in revisione", "hourglass", "in attesa del via libera", "in attesa del via libera"],
-      ["65123295", "Prestavolti", "mask", "volti presi", "volto preso"],
-      ["65123296", "Richieste e legami", "link", "richieste aperte", "richiesta aperta"],
-    ];
-  function schedario() {
-    var card = d.getElementById("f" + SCHED);
-    if (!card) return;
-    var cat = card.closest("li.skin_tbl");
-    if (!cat || cat.classList.contains("ex-sched")) return;
-    cat.classList.add("ex-sched");
-    card.classList.add("ex-sched-card");
-    var tiles = d.createElement("div");
-    tiles.className = "ex-sched-tiles";
-    tiles.innerHTML = SUBS.map(function (x) {
-      return (
-        '<a class="ex-st" href="/?f=' + x[0] + '"><span class="ex-st-ico">' + ico(x[2]) + '</span><span class="ex-st-t"><b>' + esc(x[1]) +
-        '</b><small data-f="' + x[0] + '"><em>·</em> ' + esc(x[3]) + "</small></span></a>"
-      );
-    }).join("");
-    var top = q(".wg-card-top", card) || card;
-    top.appendChild(tiles);
-    SUBS.forEach(function (x) {
-      fetch("/api.php?f=" + x[0] + "&cookie=1", { credentials: "same-origin" })
-        .then(function (r) {
-          return r.json();
-        })
-        .then(function (j) {
-          var n = +((j.info || {}).topics || 0),
-            sm = q('small[data-f="' + x[0] + '"]', tiles);
-          if (sm) sm.innerHTML = "<em>" + n + "</em> " + esc(n === 1 ? x[4] : x[3]);
-        })
-        .catch(function () {});
+    qa(".ex-ticker-in").forEach(function (t) {
+      if (t.getAttribute("data-on")) return;
+      t.setAttribute("data-on", "1");
+      t.innerHTML += t.innerHTML;
     });
   }
+
   /* ---------- Prestavolti: la galleria dei volti si compone da sola dalle schede ---------- */
   function prestavolti() {
     if (B.id !== "forum" || !/[?&]f=65123295(&|$)/.test(location.search) || q(".ex-pv")) return;
@@ -9047,10 +9018,11 @@ var WG_CONFIG = {
     clock();
     if (B.id !== "board") return;
     icons();
-    lcd();
+    weather();
+    online();
+    census();
     arrivals();
     ticker();
-    schedario();
   }
 
   /* ---------- avvio: subito, poi quando il motore ha costruito la pagina ---------- */

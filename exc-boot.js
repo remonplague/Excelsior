@@ -17,7 +17,7 @@
   var H = document.documentElement;
   /* segnale per la base di emergenza in "Colori e stili": la grafica completa e' arrivata */
   H.classList.add('olf-skin', 'exc-skin');
-  /* tema: lato villain (notte, predefinito) o lato eroi (giorno) */
+  /* tema: notte (predefinito) o giorno */
   try { if (localStorage.getItem('wg-theme') === 'light') H.classList.add('wg-light'); } catch (e) {}
   /* ingresso riservato: chi non ha un account vede solo questa schermata */
   var b = document.body;
@@ -30,28 +30,28 @@
     'html.al-locked body>*:not(#al-gate){display:none!important}' +
     'html.al-locked body{overflow:hidden!important;padding:0!important}' +
     'html.al-locked body::before,html.al-locked body::after{content:none!important}' +
-    'html.al-locked #al-gate{display:flex;position:fixed;inset:0;z-index:9;align-items:center;justify-content:center;padding:24px;overflow:hidden;background:radial-gradient(120% 80% at 50% 110%,#3b1f5c 0,#1a1030 45%,#0e0818 100%);font-family:Outfit,"Segoe UI",Arial,sans-serif;color:#e9e2f7}' +
-    '#al-gate .eg-orbit{position:absolute;left:50%;top:50%;width:1100px;height:420px;margin:-210px 0 0 -550px;border:1px solid rgba(194,245,144,.18);border-radius:50%;transform:rotate(-14deg)}' +
-    '#al-gate .eg-orbit.b{width:820px;height:300px;margin:-150px 0 0 -410px;border-color:rgba(167,123,255,.22);transform:rotate(12deg)}' +
-    '#al-gate .eg-orbit i{position:absolute;top:50%;left:-5px;width:10px;height:10px;border-radius:50%;background:#c2f590;box-shadow:0 0 16px #9be15d}' +
-    '#al-gate .eg-stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 72% 16%,#fff,transparent),radial-gradient(1.5px 1.5px at 86% 64%,#e9e2f7,transparent),radial-gradient(1px 1px at 28% 78%,#fff,transparent),radial-gradient(1px 1px at 52% 40%,#c2f590,transparent),radial-gradient(1.5px 1.5px at 6% 58%,#a77bff,transparent);opacity:.8}' +
-    '#al-gate .eg-city{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,transparent,#0e0818 80%),repeating-linear-gradient(90deg,#160d27 0 38px,#1b1130 38px 64px,#140b23 64px 92px);clip-path:polygon(0 60%,4% 60%,4% 30%,9% 30%,9% 52%,14% 52%,14% 12%,16% 12%,17% 0,18% 12%,20% 12%,20% 46%,27% 46%,27% 26%,33% 26%,33% 56%,40% 56%,40% 18%,45% 18%,45% 40%,52% 40%,52% 8%,55% 8%,55% 44%,62% 44%,62% 24%,69% 24%,69% 54%,76% 54%,76% 14%,80% 14%,80% 38%,88% 38%,88% 22%,94% 22%,94% 50%,100% 50%,100% 100%,0 100%)}' +
-    '#al-gate .al-box{position:relative;width:100%;max-width:480px;text-align:center;padding:46px 38px 30px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.16);border-radius:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 30px 80px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}' +
-    '#al-gate .al-mark{display:flex;justify-content:center;margin:0 0 12px;color:#c2f590;filter:drop-shadow(0 0 12px rgba(155,225,93,.5))}' +
-    '#al-gate h1{margin:0 0 8px;font:800 46px/1 Unbounded,"Arial Black",sans-serif;letter-spacing:-.01em;background:linear-gradient(180deg,#fff 0,#e6dcff 38%,#9d86d8 50%,#fff 56%,#d8ccff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}' +
-    '#al-gate .al-sub{margin:0 0 18px;font:600 12px/1.4 Outfit,sans-serif;letter-spacing:.08em;color:#c2f590}' +
-    '#al-gate p{margin:0 0 24px;font:italic 400 18px/1.55 Fraunces,Georgia,serif;color:#e1d8f3}' +
+    'html.al-locked #al-gate{display:flex;position:fixed;inset:0;z-index:9;align-items:center;justify-content:center;padding:24px;overflow:hidden;background:#060607;font-family:Jost,"Segoe UI",Arial,sans-serif;color:#e9e8e5}' +
+    '#al-gate .eg-bg{position:absolute;inset:-2%;background:url("https://images.unsplash.com/photo-1649267883103-f6ad38563bea?w=2000&q=60&auto=format&fit=crop") center/cover no-repeat;filter:grayscale(1) brightness(.42) contrast(1.15)}' +
+    '#al-gate .eg-veil{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(6,6,7,.2),rgba(6,6,7,.92) 80%)}' +
+    '#al-gate .eg-ring{position:absolute;left:50%;top:50%;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 40px rgba(255,255,255,.015),0 0 0 41px rgba(255,255,255,.08)}' +
+    '#al-gate .eg-ring::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 210deg,#c8202f 0 22deg,transparent 22deg 300deg,#c8202f 300deg 306deg,transparent 306deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 2px))}' +
+    '#al-gate .al-box{position:relative;width:100%;max-width:520px;text-align:center;padding:40px 40px 30px}' +
+    '#al-gate .al-mark{display:inline-block;margin:0 0 22px;padding:7px 11px 6px;background:#c8202f;font:600 15px/1 Oswald,"Arial Narrow",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff}' +
+    '#al-gate .al-k{margin:0 0 8px;font:400 10px/1 "Space Mono",monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.6)}' +
+    '#al-gate h1{margin:0 0 14px;padding-left:.2em;font:500 72px/1 "Bodoni Moda",Didot,Georgia,serif;letter-spacing:.2em;text-transform:uppercase;background:linear-gradient(180deg,#fff 0,#ececee 36%,#9a9aa0 50%,#626268 52%,#c9c9ce 72%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}' +
+    '#al-gate p{margin:0 auto 26px;max-width:420px;font:italic 400 20px/1.5 "Cormorant Garamond",Georgia,serif;color:rgba(255,255,255,.85)}' +
     '#al-gate .al-actions{display:flex;gap:10px;justify-content:center}' +
-    '#al-gate a.al-btn{flex:1;display:inline-block;padding:14px 16px 13px;font:600 14px/1 Outfit,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;color:#fff;background:rgba(255,255,255,.06);transition:transform .2s,border-color .2s}' +
-    '#al-gate a.al-btn.is-main{background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0) 52%),#9be15d;border-color:#c2f590;color:#14091f;box-shadow:0 10px 26px rgba(155,225,93,.35)}' +
-    '#al-gate a.al-btn:hover{transform:translateY(-2px);border-color:#c2f590}' +
-    '#al-gate small{display:block;margin-top:20px;font:500 12px/1.5 Outfit,sans-serif;color:#a596c8}';
+    '#al-gate a.al-btn{flex:1;max-width:200px;display:inline-block;padding:14px 16px 13px;font:500 12px/1 Oswald,"Arial Narrow",sans-serif;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border:1px solid rgba(255,255,255,.4);color:#fff;background:rgba(6,6,7,.4);transition:background .2s,border-color .2s}' +
+    '#al-gate a.al-btn.is-main{background:#c8202f;border-color:#c8202f}' +
+    '#al-gate a.al-btn:hover{border-color:#fff}' +
+    '#al-gate small{display:block;margin-top:24px;font:400 9.5px/1.5 "Space Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.5)}' +
+    '@media (max-width:560px){#al-gate h1{font-size:42px;letter-spacing:.12em}#al-gate .eg-ring{width:420px;height:420px;margin:-210px 0 0 -210px}}';
   document.head.appendChild(css);
   var g = document.createElement('div');
   g.id = 'al-gate';
-  g.innerHTML = '<div class="eg-stars"></div><div class="eg-orbit"><i></i></div><div class="eg-orbit b"></div><div class="eg-city"></div><div class="al-box"><div class="al-mark"><svg viewBox="0 0 40 40" width="58" height="58" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="20" cy="20" r="7.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(-24 20 20)"/><path d="M31 6.5l1.2 3.3 3.3 1.2-3.3 1.2L31 15.5l-1.2-3.3-3.3-1.2 3.3-1.2z" fill="currentColor" stroke="none"/></svg></div>' +
+  g.innerHTML = '<div class="eg-bg"></div><div class="eg-veil"></div><div class="eg-ring"></div><div class="al-box"><div class="al-mark">Excelsior</div>' +
+    '<div class="al-k">Terra-616 &middot; New York &middot; l&rsquo;alba dell&rsquo;Era degli Eroi</div>' +
     '<h1>Excelsior</h1>' +
-    '<div class="al-sub">L&rsquo;alba dell&rsquo;Era degli Eroi &middot; New York</div>' +
     '<p>Eroi, villain e tutto quello che sta in mezzo. Accedi con il tuo account ForumFree, oppure registrati, per entrare in scena.</p>' +
     '<div class="al-actions"><a class="al-btn is-main" href="/?act=Login">Accedi</a>' +
     '<a class="al-btn" href="https://accounts.forumfree.it/?act=Reg&amp;cid=1089899">Registrati</a></div>' +
