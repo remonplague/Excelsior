@@ -230,6 +230,7 @@ var WG_CONFIG = {
     return { k: k, n: n, re: re, name: name, land: land, kanji: rn, c: c, f: LC, svg: svg };
   }
   var VILL = [
+    god("young", 10, "YA", "Young Avengers", "La nuova generazione", "#5FD6FF", /young|giovani vendicator/, '<path d="M12 3.5l1.8 4.3 4.6.4-3.5 3 1.1 4.6L12 13.4l-4 2.4 1.1-4.6-3.5-3 4.6-.4z"/><path d="M5 20h14"/>'),
     god("avengers", 1, "AV", "Avengers", "I più potenti eroi della Terra", "#4D7CFF", /avenger|vendicator/, '<path d="M12 2.5l2.6 6.1 6.4.6-4.9 4.3 1.5 6.5L12 16.6 6.4 20l1.5-6.5L3 9.2l6.4-.6z"/>'),
     god("xmen", 2, "XM", "X-Men", "La scuola del sogno di Xavier", "#FFC24B", /x-?men|x men|xavier/, '<path d="M8 3c0 4 8 5 8 9s-8 5-8 9"/><path d="M16 3c0 4-8 5-8 9s8 5 8 9"/><path d="M9 6.5h6M8.3 12h7.4M9 17.5h6"/>'),
     god("f4", 3, "F4", "Fantastici Quattro", "La prima famiglia dell’avventura", "#3FA9FF", /fantastic|quattro|fantastici|f4/, '<circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>'),
@@ -239,7 +240,6 @@ var WG_CONFIG = {
     god("hydra", 7, "HY", "Hydra", "Taglia una testa…", "#3BBF72", /hydra|idra/, '<path d="M12 21v-8M12 13c0-4-4-4-5-8M12 13c0-4 4-4 5-8M12 13V4"/><circle cx="7" cy="4.5" r="1.2"/><circle cx="17" cy="4.5" r="1.2"/><circle cx="12" cy="3.5" r="1.2"/>'),
     god("defenders", 8, "DF", "Difensori", "Eroi di strada, giustizia di quartiere", "#FF7A3D", /defender|difensor/, '<path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 10V5a1.5 1.5 0 0 1 3 0v5M13 10V6a1.5 1.5 0 0 1 3 0v5M16 11V8.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7c-3 0-5-1.6-6-4l-1.5-4a1.6 1.6 0 0 1 3-1.2L7 14"/>'),
     god("guardians", 9, "GG", "Guardiani della Galassia", "Mercenari con un cuore, quasi sempre", "#FF9F43", /guardian|galassi/, '<circle cx="12" cy="12" r="5"/><path d="M2.5 13.5c3.5 2.5 15.5-1.8 19-5.2"/><circle cx="19" cy="5" r=".9"/><circle cx="5" cy="19" r=".9"/>'),
-    god("young", 10, "YA", "Young Avengers", "La nuova generazione", "#5FD6FF", /young|giovani vendicator/, '<path d="M12 3.5l1.8 4.3 4.6.4-3.5 3 1.1 4.6L12 13.4l-4 2.4 1.1-4.6-3.5-3 4.6-.4z"/><path d="M5 20h14"/>'),
     god("inhumans", 11, "IN", "Inumani", "La famiglia reale di Attilan", "#C77DFF", /inuman|inhuman|attilan/, '<path d="M12 2.5 18 9l-6 12.5L6 9z"/><path d="M6 9h12M12 2.5v19"/>'),
     god("solo", 0, "—", "Indipendente", "Nessuna squadra, nessun padrone", "#A7B0C8", /indipendent|solitar|nessun|solo/, '<path d="M4 9c4-2 12-2 16 0-1 6-4 9-8 9s-7-3-8-9z"/><path d="M8 11.5h2.5M13.5 11.5H16"/>'),
   ];

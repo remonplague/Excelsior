@@ -3991,7 +3991,8 @@ body#forum.olf-game .wg-trow.is-pinned .olf-scene-st{background:var(--holo); bac
  --halo:0 0 0 1px rgba(155,225,93,.4), 0 0 22px rgba(155,225,93,.16);
  --veil:rgba(18,11,30,.9);
  --photo:saturate(.92) brightness(.8) contrast(1.06); --photo-on:saturate(1.06) brightness(.96) contrast(1.04);
- --bg-photo:none; --fibers:none; --meander:none; --meander-v:none; --laurel:none; --corner:none; --orn:none; --tiles:none; --hatch:none; --bg-pat:none;
+ --bg-photo:none; --fibers:none; --tiles:none; --hatch:none; --bg-pat:none;
+ --meander:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"); --meander-v:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"); --laurel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"); --corner:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"); --orn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E");
  --hero-title:#ffffff; --hero-sub:#efe9fb;
  /* Excelsior */
  --ex-a:#9be15d; --ex-a-rgb:155,225,93; --ex-a-hi:#c9fb9c; --ex-b:#a77bff; --ex-b-rgb:167,123,255; --ex-b-hi:#cdb4ff;
@@ -4040,6 +4041,8 @@ html.wg-light body::after{background:none!important}
 html::before, html::after{content:none!important; display:none!important}
 #olf-mist{display:none!important}
 .container{background:transparent!important; border:0!important; box-shadow:none!important}
+.container>.header, h1.header.wg-hero{display:none!important}
+#topic .topic .av-thead .mback_center::before{content:none!important}
 ::selection{background:rgba(var(--ex-a-rgb),.35); color:var(--text-strong)}
 a{color:var(--gold-text)}
 a:hover{color:var(--text-strong)}
@@ -4206,10 +4209,11 @@ html.wg-light .ex-scene .ex-spk{fill:#fff; opacity:.9}
 .ex-hero::after{content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(14,8,26,.78) 0, rgba(14,8,26,.45) 38%, transparent 62%), linear-gradient(0deg, rgba(14,8,26,.55), transparent 35%); pointer-events:none}
 html.wg-light .ex-hero::after{background:linear-gradient(90deg, rgba(255,250,240,.86) 0, rgba(255,250,240,.55) 36%, transparent 60%), linear-gradient(0deg, rgba(255,250,240,.35), transparent 30%)}
 .ex-hero-in{position:relative; display:flex; align-items:flex-end; justify-content:space-between; gap:30px; min-height:470px; padding:44px 46px 40px; box-sizing:border-box}
-.ex-welcome{max-width:560px}
+.ex-hero, .ex-desk, .ex-arrivals, .ex-ticker{text-align:left}
+.ex-welcome{max-width:600px; min-width:0}
 .ex-kick{display:inline-flex; align-items:center; gap:8px; padding:7px 14px 7px 10px; border-radius:999px; background:var(--ex-glass2); border:1px solid var(--ex-edge); font:600 12px/1 var(--f-text); letter-spacing:.04em; color:var(--text-strong); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px)}
 .ex-kick .ex-i{color:var(--ex-a); width:15px; height:15px}
-.ex-title{margin:16px 0 14px!important; padding:0!important; font:800 clamp(56px,8vw,104px)/.9 var(--f-title)!important; letter-spacing:-.035em!important; text-transform:none!important; color:transparent!important; background:var(--ex-chrome); -webkit-background-clip:text; background-clip:text; filter:drop-shadow(0 8px 30px rgba(var(--ex-b-rgb),.45)); text-shadow:none!important; border:0!important}
+.ex-title{margin:16px 0 14px!important; padding:0!important; font:800 clamp(52px,6.6vw,92px)/.92 var(--f-title)!important; letter-spacing:-.04em!important; white-space:nowrap; text-transform:none!important; color:transparent!important; background:var(--ex-chrome); -webkit-background-clip:text; background-clip:text; filter:drop-shadow(0 8px 30px rgba(var(--ex-b-rgb),.45)); text-shadow:none!important; border:0!important}
 html.wg-light .ex-title{filter:drop-shadow(0 6px 0 rgba(232,67,47,.12))}
 .ex-lede{margin:0 0 24px!important; font:400 18px/1.55 var(--f-quote)!important; color:var(--soft)!important; max-width:520px; text-shadow:0 2px 14px rgba(0,0,0,.35)}
 html.wg-light .ex-lede{text-shadow:none}
@@ -4373,6 +4377,8 @@ html.wg-light .board .big_list>li.wg-card::after{background:linear-gradient(180d
 .board>li:is(.av-cat-stati-uniti, .av-cat-il-mondo, .av-cat-fuori-dal-pianeta, .av-cat-passato-e-futuro, .av-cat-realta-alternative) .wg-card .wg-card-title{font-size:18px!important}
 .board>li:is(.av-cat-stati-uniti, .av-cat-il-mondo, .av-cat-fuori-dal-pianeta, .av-cat-passato-e-futuro, .av-cat-realta-alternative) .wg-card .wg-card-desc{font-size:12.5px!important}
 .board>li:is(.av-cat-stati-uniti, .av-cat-il-mondo, .av-cat-fuori-dal-pianeta, .av-cat-passato-e-futuro, .av-cat-realta-alternative) .wg-card .wg-count{display:none!important}
+.board>li.av-cat-il-mondo .big_list{grid-template-columns:repeat(3, minmax(0,1fr))}
+.board>li.av-cat-il-mondo .big_list>li.wg-card{min-height:250px!important}
 /* fuori dal gioco e benvenuto: schede basse */
 .board>li:is(.av-cat-benvenuto, .av-cat-fuori-dal-gioco) .big_list>li.wg-card{min-height:190px!important}
 /* lo Schedario: una scheda larga con le quattro stanze */
@@ -4441,7 +4447,7 @@ body#forum.olf-game .wg-trow.olf-closed .olf-scene-st{background:var(--line3)!im
 .al3-pbar .when{font:500 12px/1 var(--f-text)!important; letter-spacing:0!important; text-transform:none!important; color:var(--muted)!important}
 #topic td.al-has-pc{width:300px!important; min-width:300px!important; padding:24px 22px 24px!important; vertical-align:top; background:radial-gradient(120% 60% at 50% 0, color-mix(in srgb, var(--vc, var(--ex-a)) 22%, transparent), transparent 70%), var(--panel2)!important; border-right:1px solid var(--line)!important}
 html.wg-light #topic td.al-has-pc{background:radial-gradient(120% 60% at 50% 0, color-mix(in srgb, var(--vc, var(--ex-a)) 16%, transparent), transparent 70%), var(--panel2)!important}
-.al-me-pic, .al-pc-pic, .av-pic{border-radius:22px!important; border:0!important; overflow:visible!important; box-shadow:0 0 0 1px var(--ex-edge), 0 0 0 5px var(--panel2), 0 0 0 6px color-mix(in srgb, var(--vc, var(--ex-a)) 60%, transparent), 0 18px 36px rgba(0,0,0,.35), 0 0 40px color-mix(in srgb, var(--vc, var(--ex-a)) 25%, transparent)!important}
+.al-me-pic, .al-pc-pic, .av-pic{border-radius:22px!important; border:0!important; padding:0!important; background:var(--panel3)!important; overflow:visible!important; box-shadow:0 0 0 1px var(--ex-edge), 0 0 0 5px var(--panel2), 0 0 0 6px color-mix(in srgb, var(--vc, var(--ex-a)) 60%, transparent), 0 18px 36px rgba(0,0,0,.35), 0 0 40px color-mix(in srgb, var(--vc, var(--ex-a)) 25%, transparent)!important}
 .al-me-pic img, .al-pc-pic img, .av-pic img{border-radius:22px!important}
 .al-me-pic::before, .al-pc-pic::before, .av-pic::before, .al-pc-pic::after, .av-pic::after{content:none!important}
 .al-pc-pic .al-crest, .av-pic .al-crest{position:absolute!important; right:-8px!important; bottom:-8px!important; left:auto!important; top:auto!important}
