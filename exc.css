@@ -3190,6 +3190,8 @@ html .wg-sec-head .wg-sec-text p, html.wg-light .wg-sec-head .wg-sec-text p{font
 html .wg-sec-head .wg-sec-meta, html .wg-sec-head .wg-sec-meta *{font:400 10px/1.4 var(--f-mono)!important; letter-spacing:.14em!important; text-transform:uppercase!important; color:rgba(255,255,255,.62)!important; font-style:normal!important}
 html .wg-sec-head .wg-sec-link{border:1px solid rgba(255,255,255,.4)!important; background:rgba(8,8,9,.4)!important; color:#fff!important}
 html .wg-sec-head .wg-sec-link:hover{border-color:#fff!important}
+/* gruppi senza numero (le sottosezioni nelle pagine interne): una stella al posto del numero */
+.board .mback_center:not([data-k])::before, .board .mback_center[data-k=""]::before{content:'\2726'!important; font:400 20px/1 var(--f-display)!important; font-style:normal!important}
 
 /* ---------- stemma della squadra: un cerchio di vetro scuro con il simbolo ---------- */
 .al-crest{width:36px!important; height:36px!important; border-radius:50%!important; background:rgba(8,8,9,.74)!important; border:1px solid rgba(255,255,255,.38)!important; box-shadow:0 4px 12px rgba(0,0,0,.4)!important; -webkit-backdrop-filter:blur(4px); backdrop-filter:blur(4px)}
