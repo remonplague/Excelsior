@@ -3181,6 +3181,15 @@ body#forum .forum .big_list>li.wg-trow:not(:has(a))>*{display:none!important}
 body#forum .forum .big_list>li.wg-trow:not(:has(a))::after{content:'Ancora nessuna discussione qui: apri tu la prima scena.'; font:italic 400 17px/1.4 var(--f-quote); color:var(--muted)}
 body#forum:has(.container>.board .big_list>li) .forum .big_list>li.wg-trow:not(:has(a)){display:none!important}
 body#forum .container>.board .title.bottom{display:none!important}
+/* testata della sezione: sempre buia, foto in bianco e nero, titolo in Bodoni con l'ombra di se stesso */
+html .wg-sec-head, html.wg-light .wg-sec-head{min-height:250px!important; padding:34px 36px 30px!important; border-radius:0!important; border:1px solid var(--line2)!important; background:linear-gradient(90deg, rgba(8,8,9,.92), rgba(8,8,9,.55) 55%, rgba(8,8,9,.18)), linear-gradient(0deg, rgba(8,8,9,.7), transparent 55%), var(--img, none) center 40% / cover no-repeat!important; background-color:#6b6b6b!important; background-blend-mode:normal, normal, luminosity!important; box-shadow:inset 0 -2px 0 var(--gold)!important}
+html .wg-sec-head .wg-sec-text h2, html.wg-light .wg-sec-head .wg-sec-text h2{position:relative; display:block; transform:none!important; font:500 58px/1 var(--f-display)!important; letter-spacing:.01em!important; text-transform:none!important; color:#fff!important; text-shadow:none!important}
+html .wg-sec-head .wg-sec-text h2::before{position:absolute; left:-4px; top:50%; transform:translateY(-58%); z-index:-1; font:italic 400 128px/1 var(--f-display)!important; color:transparent!important; -webkit-text-stroke:1px rgba(255,255,255,.16); text-shadow:none!important; filter:none!important; white-space:nowrap; pointer-events:none}
+html .wg-sec-head .wg-sec-text{position:relative; z-index:1}
+html .wg-sec-head .wg-sec-text p, html.wg-light .wg-sec-head .wg-sec-text p{font:italic 400 19px/1.45 var(--f-quote)!important; color:rgba(255,255,255,.84)!important; text-shadow:none!important}
+html .wg-sec-head .wg-sec-meta, html .wg-sec-head .wg-sec-meta *{font:400 10px/1.4 var(--f-mono)!important; letter-spacing:.14em!important; text-transform:uppercase!important; color:rgba(255,255,255,.62)!important; font-style:normal!important}
+html .wg-sec-head .wg-sec-link{border:1px solid rgba(255,255,255,.4)!important; background:rgba(8,8,9,.4)!important; color:#fff!important}
+html .wg-sec-head .wg-sec-link:hover{border-color:#fff!important}
 
 /* ---------- stemma della squadra: un cerchio di vetro scuro con il simbolo ---------- */
 .al-crest{width:36px!important; height:36px!important; border-radius:50%!important; background:rgba(8,8,9,.74)!important; border:1px solid rgba(255,255,255,.38)!important; box-shadow:0 4px 12px rgba(0,0,0,.4)!important; -webkit-backdrop-filter:blur(4px); backdrop-filter:blur(4px)}
@@ -3275,6 +3284,13 @@ html .al-kick, html.wg-light .al-kick{display:inline-block!important; padding:4p
 .olf-chi-c{border-radius:0!important; border:1px solid var(--line2)!important; background:var(--panel)!important; color:var(--text)!important}
 .olf-chi-c.is-on, .olf-chi-c[aria-pressed="true"], .olf-chi-c.on{border-color:var(--gold)!important; box-shadow:inset 0 -2px 0 var(--gold)!important}
 .olf-chi-pic img{filter:grayscale(.2)}
+/* di giorno i toni metallici delle squadre si scuriscono, per leggersi sul bianco */
+html.wg-light .al3-game .av-narr::first-letter{color:color-mix(in srgb, var(--vc, var(--gold)) 62%, #000)!important}
+html.wg-light .al-pc-name small, html.wg-light .al-me-name small, html.wg-light .ex-ds-alias, html.wg-light .olf-pc-t>small{color:color-mix(in srgb, var(--vc) 58%, #000)!important}
+html.wg-light .ex-mm>div::before, html.wg-light .ex-ab>em s{background:color-mix(in srgb, var(--vc, var(--gold)) 60%, #000)!important}
+html.wg-light .ex-ab>em s{background:linear-gradient(90deg, color-mix(in srgb, var(--vc) 60%, #000), var(--gold))!important}
+/* titolo della discussione: la descrizione va a capo, in corsivo */
+#topic .topic .av-thead .mtitle h1+span, #topic .topic .av-thead .mtitle .desc{display:block!important}
 
 /* =====================================================================
    SCHEDA: il fascicolo. Copertina con il ritratto, dati in colonna,
@@ -3346,6 +3362,9 @@ li.post.al3-is-sheet td.right{width:auto!important}
  .ex-ds-data{grid-template-columns:1fr}
  .ex-ds-band{grid-template-columns:1fr}
 }
+.ex-ds-data dt::after, .ex-ds-data dt::before{content:none!important}
+.ex-ds-id blockquote{background:none!important; border-radius:0!important; box-shadow:none!important}
+.ex-ds-id blockquote::before, .ex-ds-id blockquote::after{content:none!important}
 
 /* =====================================================================
    COMPONENTI DEL MOTORE: gioca come, portfolio, comunicatore
