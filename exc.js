@@ -5712,8 +5712,8 @@ var WG_CONFIG = {
     qa(".container > .board > li.skin_tbl").forEach(function (cat) {
       var mt = q(".mtitle", cat);
       if (mt) {
-        mt.textContent = "Luoghi";
-        mt.setAttribute("data-ghost", "Luoghi");
+        mt.textContent = "Da esplorare";
+        mt.setAttribute("data-ghost", "Da esplorare");
       }
       qa(".big_list > li", cat).forEach(function (li) {
         buildCard(li);
@@ -8374,7 +8374,7 @@ var WG_CONFIG = {
     var tl = q(".al-tab-l", tab);
     if (tl) tl.textContent = "Il Portfolio";
     body.innerHTML =
-      '<div class="olf-pf-tabs" role="tablist"><button type="button" role="tab" data-p="mine" class="is-on" aria-selected="true">I miei</button><button type="button" role="tab" data-p="camp" aria-selected="false">Il Campo</button></div>' +
+      '<div class="olf-pf-tabs" role="tablist"><button type="button" role="tab" data-p="mine" class="is-on" aria-selected="true">I miei</button><button type="button" role="tab" data-p="camp" aria-selected="false">Tutto il cast</button></div>' +
       '<div class="olf-pf-pane" data-p="mine"><p class="al-muted">Caricamento…</p></div>' +
       '<div class="olf-pf-pane" data-p="camp" hidden><p class="al-muted">Caricamento…</p></div>';
     var filled = {};
@@ -8507,13 +8507,13 @@ var WG_CONFIG = {
             "</div>"
           : '<p class="olf-stars-none">Il cielo aspetta il suo primo eroe.</p>') +
         "</section>" +
-        '<div class="olf-pf-filters"><input type="search" class="olf-pf-q" placeholder="Cerca un nome o un giocatore" aria-label="Cerca un personaggio"><select class="olf-pf-g" aria-label="Squadra"><option value="">Tutte le Case</option>' +
+        '<div class="olf-pf-filters"><input type="search" class="olf-pf-q" placeholder="Cerca un nome o un giocatore" aria-label="Cerca un personaggio"><select class="olf-pf-g" aria-label="Squadra"><option value="">Tutte le squadre</option>' +
         godOpts
           .map(function (v) {
             return '<option value="' + esc(v.k || v.name) + '">' + esc((v.kanji ? v.kanji + " · " : "") + v.name) + "</option>";
           })
           .join("") +
-        '</select><select class="olf-pf-s" aria-label="Specie"><option value="">Tutte le specie</option>' +
+        '</select><select class="olf-pf-s" aria-label="Origine"><option value="">Tutte le origini</option>' +
         Object.keys(kinds)
           .sort()
           .map(function (k) {
@@ -8827,7 +8827,15 @@ var WG_CONFIG = {
     }
   }
 
+  /* nelle discussioni di gioco il testo diventa racconto */
+  function gameTopic() {
+    if (B.id !== "topic") return;
+    var m = String(B.className).match(/(^|\s)f(\d+)(\s|$)/),
+      ids = (window.WG_CONFIG && window.WG_CONFIG.turnSections) || [];
+    if (m && ids.indexOf(m[2]) >= 0) H.classList.add("ex-game-topic");
+  }
   function decorate() {
+    gameTopic();
     themeNames();
     cards();
     catNumbers();
@@ -8917,7 +8925,7 @@ var WG_CONFIG = {
         .sort(function (a, b) {
           return +((b.sheet && b.sheet.t) || 0) - +((a.sheet && a.sheet.t) || 0);
         })
-        .slice(0, 6);
+        .slice(0, 5);
       if (!last.length) return;
       box.innerHTML = last
         .map(function (c, i) {
@@ -9026,7 +9034,7 @@ var WG_CONFIG = {
             return (
               '<a class="ex-pv-i' + (c.sheet && c.sheet.ok ? "" : " is-pend") + '" href="/?t=' + esc(c.t) + '" style="--vc:' + esc(v.c || "#ff5a4e") + '"><span class="ex-pv-pic">' +
               (/^https?:/.test(c.ritratto || "") ? '<img src="' + esc(c.ritratto) + '" alt="" loading="lazy">' : "<i>" + esc(c.nome.charAt(0)) + "</i>") +
-              "</span><b>" + esc(c.pv || "Volto da indicare") + "</b><small>" + esc(c.nome) + (c.nick ? " · " + esc(c.nick) : "") + "</small>" +
+              "</span>" + (c.pv ? "<b>" + esc(c.pv) + "</b><small>" + esc(c.nome) : "<b>" + esc(c.nome) + "</b><small>volto da indicare") + (c.nick ? " · " + esc(c.nick) : "") + "</small>" +
               (c.sheet && c.sheet.ok ? "" : "<em>in revisione</em>") + "</a>"
             );
           })
