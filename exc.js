@@ -8792,16 +8792,16 @@ var WG_CONFIG = {
       w = WX.filter(function (x) {
         return x[0].indexOf(code) >= 0;
       })[0] || [[], "Cielo di citt\u00e0", "cloud", "cloud"];
-    qa('[data-ex-wx="t"]').forEach(function (x) {
+    qa('.ex-wx-t').forEach(function (x) {
       x.textContent = isFinite(cu.temperature_2m) ? Math.round(cu.temperature_2m) + "\u00b0" : "--\u00b0";
     });
-    qa('[data-ex-wx="d"]').forEach(function (x) {
+    qa('.ex-wx-d').forEach(function (x) {
       x.textContent = w[1] + (day ? "" : " \u00b7 notte");
     });
-    qa('[data-ex-wx="w"]').forEach(function (x) {
+    qa('.ex-wx-w').forEach(function (x) {
       x.textContent = isFinite(cu.wind_speed_10m) ? Math.round(cu.wind_speed_10m) + " km/h" : "\u2013";
     });
-    qa('[data-ex-wx="i"]').forEach(function (x) {
+    qa('.ex-wx-i').forEach(function (x) {
       x.innerHTML = ico(day ? w[2] : w[3]);
     });
   }
@@ -8828,7 +8828,7 @@ var WG_CONFIG = {
         } catch (e) {}
       })
       .catch(function () {
-        qa('[data-ex-wx="d"]').forEach(function (x) {
+        qa('.ex-wx-d').forEach(function (x) {
           x.textContent = "Segnale disturbato";
         });
       });

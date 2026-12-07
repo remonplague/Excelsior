@@ -2435,6 +2435,211 @@ html.wg-light .al-ci-pic{background:var(--panel3)}
 .av-cal-mon, .av-cal-side{min-height:0; max-height:calc(100vh - 210px); overscroll-behavior:contain}
 @media (max-width: 880px){.av-cal-mon, .av-cal-side{max-height:none} .av-pop-cal .av-pop-card{max-height:calc(100vh - 32px); overflow-y:auto; overscroll-behavior:contain}}
 
+/* homepage: ultime attivita' e chiacchiere (da Avatar Legends) */
+
+.al-latest{min-width: 0}
+.al-latest .wg-hub{margin: 0}
+.wg-update{flex: 1 1 340px; position:relative; display:flex; flex-direction:column; align-items:flex-end; justify-content:center; gap: 14px; min-height: 240px; padding: 28px 32px 28px 72px; background:var(--tile) var(--img, none) center / cover no-repeat; clip-path:polygon(14% 0, 100% 0, 100% 100%, 0 100%)}
+.wg-recent-item{display:flex; justify-content:space-between; gap: 12px; margin-bottom: 8px; padding: 12px 14px; background:var(--tile)}
+.wg-recent-item>div{min-width: 0}
+.wg-recent-item a{display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font: 700 11px var(--f-text); text-transform:uppercase; color:var(--text-strong)}
+.wg-recent-item a:hover{color:var(--gold-text)}
+.wg-recent-item small{font: 700 9px var(--f-text); text-transform:uppercase; color:var(--dim)}
+.wg-recent-item time{flex: 0 0 auto; font-size: 9px; white-space:nowrap; color:var(--dim)}
+.wg-recent-empty{margin: 0; font-size: 12px; font-style:italic; color:var(--faint)}
+#board .stats{margin-top: 28px}
+#board .stats .skin_tbl{margin-bottom: 16px; background:var(--panel); border: 1px solid var(--line)}
+@media screen and (max-width: 960px){
+.wg-update{clip-path:none; padding-left: 32px}
+}
+.wg-recent-item{align-items:center; border-radius: 10px}
+.wg-recent-item .wg-ava{width: 36px; height: 36px; border-radius: 8px; font-size: 14px}
+.wg-recent-txt{flex: 1 1 auto; min-width: 0}
+.wg-recent-item small a{display:inline; font:inherit; text-transform:inherit; color:var(--muted)}
+.wg-hub{flex: 1 1 400px; display:flex; flex-direction:column; min-width: 0; margin: 16px 16px 16px 6px; overflow:hidden; border-radius: 12px; background:var(--panel); border: 1px solid var(--line2)}
+.wg-hub-tabs{display:flex; gap: 4px; padding: 5px; background:var(--panel3); border-bottom: 1px solid var(--line2)}
+.wg-hub-tabs button{flex: 1; display:inline-flex; align-items:center; justify-content:center; gap: 7px; padding: 9px 8px; border: 0; border-radius: 8px; background:transparent; font: 700 10px var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--faint); cursor:pointer; transition:background .2s, color .2s}
+.wg-hub-tabs button:hover{color:var(--soft)}
+.wg-hub-tabs button.on{color:var(--text-strong); background:var(--tile); box-shadow:inset 0 -2px 0 var(--gold)}
+.wg-hub-pane{display:none; box-sizing:border-box; height: 232px; padding: 10px 12px; overflow-y:auto; scrollbar-width:thin}
+.wg-hub-pane.on{display:block}
+.wg-hub .wg-recent-item{margin-bottom: 6px; padding: 9px 12px}
+.wg-hub .wg-recent-item .wg-ava{width: 32px; height: 32px}
+.wg-hub .wg-recent-empty{margin: 70px 0 0; text-align:center; font:italic 14px var(--f-quote); color:var(--dim)}
+.wg-hub .wg-hub-pane.on.is-tag{display:flex; flex-direction:column; padding: 0; overflow:hidden}
+.wg-hub .tag, .wg-hub .tag .skin_tbl{flex: 1; display:flex; flex-direction:column; min-height: 0; margin: 0; background:transparent; border: 0; box-shadow:none}
+.wg-hub .tag .mback{display:none}
+.wg-hub .tag .mainbg{flex: 1; display:flex; flex-direction:column; min-height: 0; padding: 0; background:transparent; border: 0}
+.wg-hub .tag .list{flex: 1 1 0; height:auto!important; max-height:none!important; min-height: 0; margin: 0; padding: 10px 14px; overflow-y:auto; list-style:none; scrollbar-width:thin; font-size: 12px; line-height: 1.5; color:var(--soft)}
+.wg-hub .tag .list:empty::before{content:'Ancora nessun messaggio: rompi il ghiaccio.'; display:block; margin-top: 62px; text-align:center; font:italic 14px var(--f-quote); color:var(--dim)}
+.wg-hub .tag form{margin: 0; padding: 8px; border-top: 1px solid var(--line2); background:var(--panel3)}
+.wg-hub .tag table.ww, .wg-hub .tag table.ww tbody, .wg-hub .tag table.ww tr{display:flex; width: 100%; align-items:center; gap: 8px}
+.wg-hub .tag table.ww td{display:block; width:auto!important; padding: 0; border: 0; background:transparent}
+.wg-hub .tag table.ww>tbody>tr>td:last-child{flex: 0 0 auto}
+.wg-hub .tag table.ww>tbody>tr>td:first-child{display:none}
+.wg-hub .tag table.ww>tbody>tr>td:nth-child(2){flex: 1; min-width: 0}
+.wg-hub .tag table.ww table, .wg-hub .tag table.ww table tbody, .wg-hub .tag table.ww table tr, .wg-hub .tag table.ww table td{display:block; width: 100%}
+.wg-hub .tag textarea{box-sizing:border-box; width: 100%!important; height: 38px!important; min-height: 0; margin: 0; padding: 9px 12px; resize:none; border-radius: 8px; border: 1px solid var(--line3); background:var(--panel); font: 13px/1.4 var(--f-text); color:var(--text)}
+.wg-hub .tag textarea:focus{outline: 0; border-color:color-mix(in srgb, var(--gold) 55%, var(--line3))}
+.wg-hub .tag button{height: 38px; padding: 0 16px; border: 0; border-radius: 8px; background:var(--gold); font: 800 10px var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--on-acc); cursor:pointer}
+.wg-hub .tag button[type=submit]:hover{filter:brightness(1.1)}
+@media screen and (max-width: 900px){
+.wg-hub{flex-basis: 100%; margin: 0 16px 16px}
+}
+.wg-hub .tag .list li.wg-tm{display:grid; grid-template-columns: 30px auto 1fr auto auto; grid-template-areas:"ava name when del ip" "ava msg msg msg msg"; align-items:center; gap: 2px 8px; margin: 0 0 10px; padding: 0; background:transparent; border: 0}
+.wg-hub .tag .list li.wg-tm:last-child{margin-bottom: 0}
+.wg-tm>.wg-ava{grid-area:ava; align-self:start; width: 30px; height: 30px; font-size: 12px}
+.wg-hub .tag .list .wg-tm>.nickname{grid-area:name; font: 700 10px/1.2 var(--f-text); letter-spacing:.08em; text-transform:uppercase; color:var(--gold-text)}
+.wg-tm>.nickname b{font-weight: 700}
+.wg-tm>.when{grid-area:when; font: 700 9px/1.2 var(--f-text); letter-spacing:.06em; color:var(--faint)}
+.wg-tm>img{grid-area:del; width: 10px!important; height: 10px!important; cursor:pointer}
+.wg-hub .tag .list .wg-tm>a:not(.nickname){grid-area:ip; font: 700 8px var(--f-text); letter-spacing:.1em; text-transform:uppercase; color:var(--faint)}
+.wg-tm>img, .wg-tm>a:not(.nickname){opacity: 0; transition:opacity .2s}
+.wg-tm:hover>img, .wg-tm:hover>a:not(.nickname){opacity:.7}
+.wg-tm>.tsep, .wg-tm>br{display:none}
+.wg-tm>.tmsg{grid-area:msg; justify-self:start; max-width: 100%; margin-top: 2px; padding: 6px 11px; border-radius: 3px 12px 12px 12px; background:var(--tile); border: 1px solid var(--line2); font-size: 12px; line-height: 1.5; color:var(--text); overflow-wrap:anywhere}
+.wg-tm-me>.tmsg{background:color-mix(in srgb, var(--gold) 13%, var(--tile)); border-color:color-mix(in srgb, var(--gold) 32%, var(--line2))}
+.wg-tm>.tmsg a{color:var(--gold-text)}
+.wg-hub .tag form{margin-top:auto}
+.al3-seen{display:flex; gap: 10px; padding: 4px 2px 10px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin}
+.al3-seen-u{display:flex; flex:none; flex-direction:column; align-items:center; gap: 5px; width: 74px; color:inherit!important; text-align:center; scroll-snap-align:start}
+.al3-seen-av{width: 52px; height: 52px; border: 2px solid var(--line3); border-radius: 50%; background:var(--tile); overflow:hidden; transition:border-color .2s}
+.al3-seen-u:hover .al3-seen-av{border-color:var(--gold)}
+.al3-seen-av img{width: 100%; height: 100%; object-fit:cover}
+.al3-seen-u b{max-width: 100%; overflow:hidden; font: 700 10px/1 var(--f-heavy); color:var(--text-strong); text-overflow:ellipsis; white-space:nowrap}
+.al3-seen-u small{font: 600 9px/1 var(--f-text); color:var(--faint)}
+.al3-seen-c{margin: 2px 0 16px; font: 600 10px/1 var(--f-text); color:var(--faint)}
+.al3-nw-k{display:flex; align-items:center; gap: 6px; margin-bottom: 8px; font: 700 9px/1 var(--f-heavy); letter-spacing:.22em; text-transform:uppercase; color:var(--gold-text)}
+.al3-nw-k .al3-i{width: 14px; height: 14px}
+.al3-nw{display:flex; align-items:center; gap: 14px; padding: 12px; border: 1px solid color-mix(in srgb, var(--vc, var(--gold)) 60%, transparent); border-radius: 8px; background:linear-gradient(120deg, color-mix(in srgb, var(--vc, var(--gold)) 24%, transparent), var(--panel2) 70%); box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--vc, var(--gold)) 70%, transparent); color:inherit!important; transition:transform .2s}
+.al3-nw:hover{transform:translatey(-2px)}
+.al3-nw-pic{position:relative; flex:none; width: 64px; height: 84px; border-radius: 5px; background:var(--tile); overflow:hidden}
+.al3-nw-pic img{width: 100%; height: 100%; object-fit:cover}
+.al3-nw-pic .al-crest{position:absolute; right: 3px; bottom: 3px; transform:scale(.7); transform-origin: 100% 100%}
+.al3-nw-id{display:flex; flex-direction:column; gap: 6px; min-width: 0}
+.al3-nw-id b{font: 400 20px/1.05 var(--f-display); color:var(--text-strong)}
+.al3-nw-id em{font: 700 8px/1 var(--f-heavy); font-style:normal; letter-spacing:.18em; text-transform:uppercase; color:var(--vc, var(--gold))}
+.al3-nw-id small{font: 600 10px/1 var(--f-text); color:var(--faint)}
+.al-latest{min-width: 0; margin-left: 0!important; margin-right: 0!important}
+.al-latest .wg-hub{width: 100%!important; max-width:none!important}
+.al-latest .wg-hub{display:flex!important; flex-direction:column; gap: 10px; padding: 12px!important}
+.al-latest .wg-hub>*, .al-latest .wg-hub-pane>*, .al-latest .tag, .al-latest .tag .skin_tbl, .al-latest .tag .mainbg{width: 100%!important; max-width:none!important; margin-left: 0!important; margin-right: 0!important; box-sizing:border-box}
+.al-latest .wg-hub-tabs{display:grid!important; grid-template-columns:repeat(3, 1fr); gap: 6px; margin: 0!important; padding: 0!important; border: 0!important; background:none!important}
+.al-latest .wg-hub-tabs button{display:flex!important; align-items:center; justify-content:center; gap: 6px; height: 32px; margin: 0!important; padding: 0 8px!important; border: 1px solid var(--line3)!important; border-radius: 0!important; background:var(--page)!important; clip-path:polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); font: 700 9px/1 var(--f-heavy)!important; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)!important; box-shadow:none!important}
+.al-latest .wg-hub-tabs button:hover{color:var(--text-strong)!important}
+.al-latest .wg-hub-tabs button.on{background:var(--gold)!important; border-color:var(--gold)!important; color:var(--on-acc)!important}
+.al-latest .wg-hub-tabs button::after, .al-latest .wg-hub-tabs button::before{display:none!important}
+.al-latest .wg-hub-tabs svg{width: 13px; height: 13px}
+.al-latest .wg-hub-pane{min-height: 300px}
+.al-latest .tag ol.list{height: 240px!important; max-height:none!important; margin: 0!important; padding: 0 4px 0 0!important; overflow-y:auto}
+.al-latest .wg-tm .tmsg{background:var(--panel3)!important; border-left: 2px solid var(--gold)!important; border-radius: 0 8px 8px 8px!important}
+.al-latest .tag form{display:flex!important; align-items:stretch; gap: 8px; margin: 0!important; padding: 10px 0 0!important; border-top: 1px solid var(--line2)}
+.al-latest .tag textarea{flex: 1; min-width: 0; width:auto!important; height: 40px!important; min-height: 40px; margin: 0!important; padding: 10px 12px!important; resize:none!important; overflow:hidden!important; border: 1px solid var(--line3)!important; border-radius: 0!important; background:var(--page)!important; color:var(--text-strong)!important; font: 13px/1.4 var(--f-text)!important}
+.al-latest .tag textarea:focus{border-color:var(--gold)!important; outline: 0}
+.al-latest .tag form button{height: 40px!important; margin: 0!important; padding: 0 18px!important; border: 0!important; border-radius: 0!important; background:var(--gold)!important; color:var(--on-acc)!important; clip-path:polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); font: 700 10px/40px var(--f-heavy)!important; letter-spacing:.12em; text-transform:uppercase; cursor:pointer}
+.al-latest .wg-recent-list{display:flex!important; flex-direction:column; gap: 6px; max-height: 300px; overflow-y:auto}
+.al-latest .wg-recent-item{display:grid!important; grid-template-columns: 38px minmax(0, 1fr); column-gap: 10px; row-gap: 3px; align-items:center; margin: 0!important; padding: 9px 10px!important; background:var(--page)!important; border: 0!important; border-left: 3px solid var(--gold)!important; border-radius: 0!important; text-align:left}
+.al-latest .wg-recent-item .wg-ava{grid-row:span 2; margin: 0!important}
+.al-latest .wg-recent-item .wg-ava img{display:block; width: 38px; height: 38px; object-fit:cover; border: 2px solid var(--gold); border-radius: 4px}
+.al-latest .wg-recent-txt{min-width: 0; margin: 0!important}
+.al-latest .wg-recent-title{display:block; font: 400 13px/1.2 var(--f-display)!important; letter-spacing: 0!important; text-transform:none!important; color:var(--text-strong)!important}
+.al-latest .wg-recent-title:hover{color:var(--gold)!important}
+.al-latest .wg-recent-txt small, .al-latest .wg-recent-txt small a{font: 700 9px/1.4 var(--f-heavy)!important; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)!important}
+.al-latest .wg-recent-item time{grid-column: 2; margin: 0!important; font: 700 9px/1.4 var(--f-heavy); letter-spacing:.12em; text-transform:uppercase; color:var(--faint)}
+.al3-seen-c, .al-pop .al3-stat{display:flex!important; align-items:center; justify-content:center; gap: 8px; margin: 14px 0 0!important; padding: 10px 12px!important; background:var(--page); border: 1px solid var(--line2); border-left: 3px solid var(--gold); font: 700 9px/1.2 var(--f-heavy)!important; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)!important}
+.al3-seen-c b, .al3-stat b{font: 400 20px/1 var(--f-display); letter-spacing: 0; color:var(--gold)}
+.al-latest .tag form table.ww{width: 100%!important; border-spacing: 0}
+.al-latest .tag form table.ww>tbody>tr{display:flex!important; gap: 8px; align-items:stretch}
+.al-latest .tag form table.ww>tbody>tr>td{padding: 0!important}
+.al-latest .tag form table.ww>tbody>tr>td:nth-child(2){flex: 1; min-width: 0}
+.al-latest .tag form table.ww td table, .al-latest .tag form table.ww td table tbody, .al-latest .tag form table.ww td table tr, .al-latest .tag form table.ww td table td{display:block!important; width: 100%!important; margin: 0!important; padding: 0!important}
+.al-latest .tag form table.ww textarea{width: 100%!important}
+.al3-seen-c{margin: 14px 0 16px!important}
+
+/* =====================================================================
+   AVATAR LEGENDS - homepage: benvenuto, bacheca, ultime attivita'
+   e il quadrante delle Quattro Nazioni
+   ===================================================================== */
+.al-board{position:relative; display:grid; grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 1fr); gap:0; margin:30px 0 0; background:var(--panel);
+ clip-path:polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut))}
+.al-board>div{min-width:0; padding:34px 28px 30px; text-align:left}
+.al-board>div+div{border-left:1px solid var(--line)}
+.al-intro{position:relative; overflow:hidden; background:radial-gradient(130% 90% at 0 0, rgba(var(--acc-rgb),.14), transparent 60%)}
+.al-intro::after{content:'\57CE'; position:absolute; right:-14px; bottom:-34px; font:400 210px/1 var(--f-glyph); color:rgba(var(--ink-rgb),.045); pointer-events:none}
+.al-era{display:inline-flex; align-items:center; gap:10px; margin:0 0 20px; padding:7px 14px 7px 7px; border:1px solid var(--line3); font:500 10px/1 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:var(--muted)}
+.al-era b{padding:5px 9px; background:var(--gold); color:var(--on-acc); font-weight:600; order:-1}
+.al-era small{font-size:inherit}
+.al-board .al-title{margin:0 0 8px; font:400 34px/1.12 var(--f-display); letter-spacing:.05em; color:var(--text-strong)}
+.al-sub{display:block; margin:0 0 18px; font:500 10.5px/1.4 var(--f-text); letter-spacing:.32em; text-transform:uppercase; color:var(--gold-text)}
+.al-text{position:relative; z-index:1; margin:0 0 22px; font:400 17px/1.6 var(--f-quote); color:var(--soft)}
+.al-guides{position:relative; z-index:1; display:flex; flex-wrap:wrap; gap:8px}
+.al-guides a{padding:9px 14px; border:1px solid var(--line3); font:500 10px/1 var(--f-text); letter-spacing:.18em; text-transform:uppercase; color:var(--text)!important; text-decoration:none!important; transition:border-color .2s, color .2s, background .2s}
+.al-guides a:hover{border-color:var(--gold); color:var(--gold-text)!important}
+.al-guides a.is-main{background:var(--gold); border-color:var(--gold); color:var(--on-acc)!important}
+.al-guides a.is-main:hover{filter:brightness(1.08)}
+.al-h{display:flex; align-items:center; gap:12px; margin:0 0 18px; font:400 20px/1 var(--f-display); letter-spacing:.14em; text-transform:uppercase; color:var(--text-strong)}
+.al-h::after{content:''; flex:1; height:1px; background:linear-gradient(90deg, var(--line3), transparent)}
+.al-notice{display:grid; grid-template-columns:38px minmax(0, 1fr); column-gap:14px; margin:0 0 12px; padding:12px 12px 12px 0; border-bottom:1px solid var(--line); color:var(--text)!important; text-decoration:none!important}
+.al-notice:last-child{border-bottom:0}
+.al-notice i{grid-row:1 / span 3; display:flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:50%; border:1px solid var(--gold); color:var(--gold-text)}
+.al-notice i svg{width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.al-notice b{font:500 13px/1.3 var(--f-text); letter-spacing:.08em; text-transform:uppercase; color:var(--text-strong)}
+.al-notice small{font:500 9.5px/1.6 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:var(--gold-text)}
+.al-notice span{margin-top:4px; font:400 15px/1.4 var(--f-quote); color:var(--muted)}
+.al-notice:hover b{color:var(--gold-text)}
+.al-notice:hover i{background:var(--gold); color:var(--on-acc)}
+@media screen and (max-width: 980px){
+ .al-board{grid-template-columns:1fr}
+ .al-board>div+div{border-left:0; border-top:1px solid var(--line)}
+}
+
+/* ---------- il quadrante delle Quattro Nazioni ---------- */
+.al-summit{position:relative; margin:0; padding:0 0 8px}
+.al-stage{position:relative; width:1000px; height:700px; margin:0 auto}
+.al-lines{position:absolute; inset:0; width:100%; height:100%; fill:none; stroke:rgba(var(--ink-rgb),.1); stroke-width:1}
+.al-lines .al-l-acc{stroke:rgba(var(--acc-rgb),.45)}
+.al-lines .al-l-dash{stroke-dasharray:3 7}
+.al-core{position:absolute; left:50%; top:50%; z-index:2; width:400px; min-height:190px; transform:translate(-50%, -50%); box-sizing:border-box; padding:26px 30px 22px; text-align:center; background:var(--panel2); border:1px solid var(--line2); box-shadow:0 0 0 6px var(--panel), 0 0 0 7px var(--line2);
+ transition:border-color .25s}
+.al-core[style*="--vc"]{border-color:var(--vc)}
+.al-core-kanji{display:block; margin:0 0 6px; font:400 46px/1 var(--f-glyph); color:var(--vc, var(--gold))}
+.al-core-name{display:block; font:400 24px/1.2 var(--f-display); letter-spacing:.06em; color:var(--text-strong)}
+.al-core-meta{display:block; margin:6px 0 0; font:500 9.5px/1.5 var(--f-text); letter-spacing:.22em; text-transform:uppercase; color:var(--vc, var(--gold-text))}
+.al-core-quote{margin:12px 0 0; font:italic 500 17px/1.4 var(--f-quote); color:var(--soft)}
+.al-core-desc{margin:10px 0 0; font:400 15px/1.5 var(--f-quote); color:var(--muted)}
+.al-core:has(.al-core-feed) .al-core-desc{display:none}
+.al-core-locs{display:none; flex-wrap:wrap; justify-content:center; gap:6px; margin:12px 0 0}
+.al-core-locs a{padding:5px 10px; border:1px solid var(--line3); font:500 9px/1 var(--f-text); letter-spacing:.16em; text-transform:uppercase; color:var(--text)!important}
+.al-core-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:16px 0 0; padding:12px 0 0; border-top:1px solid var(--line2); font:500 10px/1.4 var(--f-text); letter-spacing:.08em; color:var(--dim); text-align:left}
+.al-core-go{flex:0 0 auto; padding:8px 14px; background:var(--vc, var(--gold)); font:600 9.5px/1 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:#FFF8F0!important}
+.al-core-feed{margin:14px 0 0; text-align:left}
+.al-cf-h{margin:0 0 8px; font:500 9.5px/1 var(--f-text); letter-spacing:.22em; text-transform:uppercase; color:var(--vc, var(--gold-text))}
+.al-plate{position:absolute; left:calc(50% + var(--x)); top:calc(50% + var(--y)); z-index:3; display:flex; flex-direction:column; align-items:center; gap:4px; width:200px; transform:translate(-50%, -50%); text-align:center; text-decoration:none!important}
+.al-hitai{position:relative; display:flex; align-items:center; justify-content:center; width:116px; height:116px; margin:0 0 8px; border-radius:50%; background:var(--panel2); box-shadow:0 0 0 1px var(--c), 0 0 0 7px var(--panel), 0 0 0 8px color-mix(in srgb, var(--c) 45%, transparent); transition:background .25s, box-shadow .25s, transform .25s}
+.al-metal{display:flex; align-items:center; justify-content:center; width:100%; height:100%; border-radius:50%; background:radial-gradient(circle, color-mix(in srgb, var(--c) 18%, transparent), transparent 70%)}
+.al-kanji{font:400 58px/1 var(--f-glyph); color:var(--c); transition:color .25s}
+.al-vname{font:400 19px/1.15 var(--f-display); letter-spacing:.06em; color:var(--text-strong)}
+.al-land{font:500 9px/1.4 var(--f-text); letter-spacing:.24em; text-transform:uppercase; color:var(--c)}
+.al3-pl-st{font:500 9px/1.4 var(--f-text); letter-spacing:.14em; text-transform:uppercase; color:var(--dim)}
+.al3-pl-st i{font-style:normal; color:var(--text)}
+.al-plate:hover .al-hitai, .al-plate:focus .al-hitai, .al-plate.is-on .al-hitai{background:var(--c); transform:scale(1.05)}
+.al-plate:hover .al-kanji, .al-plate:focus .al-kanji, .al-plate.is-on .al-kanji{color:#FFF8F0}
+.al3-pl-img{display:none}
+.al3-sm-tot{display:flex; justify-content:center; gap:12px; margin:6px 0 0}
+.al3-sm-tot>div{display:flex; flex-direction:column; align-items:center; min-width:150px; padding:12px 16px; border:1px solid var(--line2); background:var(--panel2)}
+.al3-sm-tot b{font:400 24px/1.1 var(--f-display); color:var(--text-strong)}
+.al3-sm-tot span{margin-top:4px; font:500 9px/1.4 var(--f-text); letter-spacing:.2em; text-transform:uppercase; color:var(--dim)}
+@media screen and (max-width: 860px){
+ .al-stage{width:auto; height:auto; zoom:1!important; display:grid; grid-template-columns:1fr 1fr; gap:22px 10px; padding:10px 0}
+ .al-lines{display:none}
+ .al-core{position:relative; left:auto; top:auto; grid-column:1 / -1; grid-row:1; width:auto; transform:none}
+ .al-plate{position:relative; left:auto; top:auto; width:auto; transform:none}
+ .al-hitai{width:88px; height:88px}
+ .al-kanji{font-size:44px}
+ .al3-sm-tot{flex-wrap:wrap}
+ .al3-sm-tot>div{min-width:0; flex:1 1 30%}
+}
+
 /* struttura dei componenti olf- (Oltre la Foschia), senza colori: la pelle la mette Excelsior */
 html.olf-lock{overflow:hidden}
 #olf-mist{display:none}
@@ -2928,14 +3133,14 @@ html.wg-light .wg-card .wg-card-bar{background:#fff!important}
 .wg-card .wg-last-when, .wg-card .wg-last-who{font:400 9px/1.6 var(--f-mono)!important; letter-spacing:.06em!important}
 .wg-card .wg-last-who a{color:var(--gold-text)!important}
 .wg-card .wg-last-empty{font:italic 400 15px/1.3 var(--f-quote)!important}
-.wg-card .wg-card-title{position:relative; padding:18px 18px 3px!important; font:500 21px/1.12 var(--f-display)!important; letter-spacing:.1em!important; background:transparent!important}
-.wg-card .wg-card-title::before{content:counter(exsec, decimal-leading-zero); position:absolute; left:16px; top:20px; font:400 9.5px/1 var(--f-mono); letter-spacing:.1em; color:rgba(255,255,255,.42)}
+.wg-card .wg-card-title{position:static!important; padding:18px 18px 3px!important; font:500 21px/1.12 var(--f-display)!important; letter-spacing:.1em!important; background:transparent!important}
+.wg-card .wg-card-title::before{content:counter(exsec, decimal-leading-zero); position:absolute; z-index:3; left:14px; top:12px; padding:4px 6px 3px; background:rgba(0,0,0,.62); font:400 9.5px/1 var(--f-mono); letter-spacing:.1em; color:rgba(255,255,255,.9)}
 .wg-card .wg-card-title a{color:#fff!important}
 .wg-card .wg-card-desc{background:transparent!important; font:italic 400 15.5px/1.35 var(--f-quote)!important; color:rgba(255,255,255,.72)!important}
 .wg-card .wg-chips{background:transparent!important}
 .wg-card .wg-chips a{border-color:rgba(255,255,255,.3)!important; font:500 10px/1 var(--f-title)!important; letter-spacing:.16em!important; border-radius:0!important}
 .board .big_list>li.wg-card:hover{--band:var(--gold)}
-.board .big_list>li.wg-card:hover .wg-card-title::before{color:rgba(255,255,255,.75)}
+.board .big_list>li.wg-card:hover .wg-card-title::before{background:var(--gold)}
 .board .big_list>li.wg-card:hover .wg-card-desc{color:rgba(255,255,255,.9)!important}
 .wg-card.on .wg-card-title a::before{background:var(--gold)!important; box-shadow:0 0 0 3px rgba(var(--acc-rgb),.3)!important}
 .board .big_list>li.wg-card:hover.on .wg-card-title a::before{background:#fff!important}
@@ -3228,6 +3433,15 @@ html body .al-side.olf-pf, html.wg-light body .al-side.olf-pf{background:var(--p
 .olf-iris-foot textarea, .olf-iris-foot input{border-radius:0!important; background:var(--panel)!important; border:1px solid var(--line2)!important; color:var(--text)!important}
 .olf-iris-foot button{border-radius:0!important; background:var(--gold)!important; color:#fff!important; font:500 10px/1 var(--f-title)!important; letter-spacing:.18em!important}
 
+/* ---------- linguetta del portfolio: struttura ---------- */
+html body .al-side-tab{width:44px!important; padding:10px 0 14px!important; gap:10px!important; border-radius:0!important}
+html body .al-side-tab .al-tab-k{display:grid; place-items:center; width:32px!important; height:32px!important; margin:0 auto; border-radius:50%; overflow:hidden; background:var(--tile); box-shadow:0 0 0 1px var(--line3)!important; font:italic 500 14px/1 var(--f-display)!important; text-shadow:none!important}
+.olf-tab-pic{display:block; width:100%; height:100%}
+.olf-tab-pic img{width:100%; height:100%; object-fit:cover; object-position:50% 20%}
+html body .al-side.olf-pf{width:360px!important}
+html body.al-side-open .al-side-tab{left:360px!important}
+@media (max-width:480px){html body .al-side.olf-pf{width:86vw!important} html body.al-side-open .al-side-tab{left:86vw!important}}
+
 /* ---------- Prestavolti: la galleria dei volti ---------- */
 .ex-pv{margin:18px 0; padding:26px 26px 28px; border:1px solid var(--line2); background:var(--panel)}
 .ex-pv-h{margin:0 0 20px; padding:0 0 14px; border-bottom:1px solid var(--line2); text-align:center}
@@ -3332,7 +3546,7 @@ html.wg-light .ex-cen>div{background:#fff}
 .ex-cen>div:nth-child(2) b{color:var(--gold-text)}
 /* skyline e oblo' */
 .ex-open-c{position:relative; height:420px}
-.ex-skyline{position:absolute; left:-30px; right:-30px; bottom:54px; width:calc(100% + 60px); height:auto; overflow:visible; opacity:.9}
+.ex-skyline{position:absolute; left:-30px; right:-30px; bottom:0; width:calc(100% + 60px); height:auto; overflow:visible; opacity:.9}
 .ex-skyline .b, .ex-skyline .w2, .ex-skyline .globe *{fill:none; stroke:rgba(233,232,229,.55); stroke-width:1; vector-effect:non-scaling-stroke}
 .ex-skyline .w{fill:rgba(233,232,229,.55)}
 .ex-skyline .globe .orb{stroke:var(--gold)}
@@ -3340,7 +3554,7 @@ html.wg-light .ex-cen>div{background:#fff}
 html.wg-light .ex-skyline .b, html.wg-light .ex-skyline .w2, html.wg-light .ex-skyline .globe *{stroke:rgba(20,20,22,.55)}
 html.wg-light .ex-skyline .w{fill:rgba(20,20,22,.5)}
 html.wg-light .ex-skyline .globe .orb{stroke:var(--gold)}
-.ex-portals{position:absolute; left:50%; top:0; width:560px; height:310px; margin-left:-280px}
+.ex-portals{position:absolute; left:50%; top:0; width:560px; height:310px; transform:translateX(-50%)}
 .ex-portal{position:absolute; top:0; width:288px; height:288px; margin:0; border-radius:50%; overflow:visible}
 .ex-portal.is-a{left:0; top:14px; z-index:2}
 .ex-portal.is-b{right:0; z-index:1}
@@ -3370,8 +3584,8 @@ html.wg-light .ex-word{background:linear-gradient(180deg,#2c2c30 0%,#55555b 42%,
 html.wg-light .ex-btn{border-color:rgba(0,0,0,.35); color:#161618!important; background:rgba(255,255,255,.6)}
 html.wg-light .ex-btn.is-main{background:var(--gold); border-color:var(--gold); color:#fff!important}
 html.wg-light .ex-btn.is-ghost{background:transparent; border-color:transparent; text-decoration-color:rgba(0,0,0,.3)}
-@media (max-width:1100px){.ex-open-grid{grid-template-columns:1fr}.ex-open-l, .ex-open-r{display:grid; grid-template-columns:1fr 1fr}.ex-open-c{order:-1; height:380px}.ex-portals{transform:scale(.8); transform-origin:50% 0}}
-@media (max-width:640px){.ex-open-l, .ex-open-r{grid-template-columns:1fr}.ex-portals{transform:scale(.56)}.ex-open-c{height:280px}}
+@media (max-width:1100px){.ex-open-grid{grid-template-columns:1fr}.ex-open-l, .ex-open-r{display:grid; grid-template-columns:1fr 1fr}.ex-open-c{order:-1; height:380px}.ex-portals{transform:translateX(-50%) scale(.8); transform-origin:50% 0}}
+@media (max-width:640px){.ex-open-l, .ex-open-r{grid-template-columns:1fr}.ex-portals{transform:translateX(-50%) scale(.56)}.ex-open-c{height:280px}}
 
 /* ---------- il Quotidiano: la prima pagina ---------- */
 .ex-paper{margin:26px 0 0; border:1px solid var(--line2); background:var(--panel)}
@@ -3453,3 +3667,16 @@ html.wg-light .ex-latest .wg-hub{background:#fafaf9!important}
 .ex-card-rk{position:absolute; left:16px; top:31px; font:italic 500 13px/1 var(--f-display); color:rgba(255,255,255,.8)}
 @media (max-width:980px){.ex-cards{grid-template-columns:repeat(3, minmax(0,1fr))}}
 @media (max-width:600px){.ex-cards{grid-template-columns:repeat(2, minmax(0,1fr))}}
+.ex-open, .ex-paper, .ex-cast{box-sizing:border-box; max-width:calc(100% + 32px)}
+.ex-paper, .ex-cast{max-width:100%}
+.ex-flash-m, .ex-open-c, .ex-open-grid>*{min-width:0}
+/* i div di ForumFree hanno margin:auto: nelle griglie li restringerebbe */
+.ex-open div, .ex-paper div, .ex-cast div, .ex-ds div, .ex-pv div{margin-left:0; margin-right:0}
+table:has(.ex-open){table-layout:fixed!important; width:100%!important}
+.ex-flash-m{width:0}
+.ex-wx-dl dt, .ex-wx-dl dd{display:block}
+
+.ex-paper, .ex-cast{text-align:left}
+.ex-latest .wg-hub-tabs button{display:inline-flex!important; align-items:center; justify-content:center; gap:7px!important}
+.ex-latest .wg-hub-tabs button svg{width:13px; height:13px; flex:0 0 13px}
+.ex-latest .wg-hub-tabs button+button{border-left:1px solid var(--line2)!important}
